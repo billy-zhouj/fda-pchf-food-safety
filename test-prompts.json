@@ -1,7 +1,7 @@
 {
   "skill": "fda-pchf-food-safety",
-  "version": "4.24",
-  "source_book": "30 类来源，分三层。【法规正文 12 套】21 CFR Part 1 Subpart L（FSVP，§§1.500–1.514，eCFR 2026-11-20，v4.21 增量，CAP-33）、Part 1 Subpart O（卫生运输，§§1.900–1.934，eCFR 2026-11-20，v4.22 增量，CAP-35）、Part 1 Subpart S（食品追溯记录，§§1.1300–1.1465，eCFR 2026-11-20，v4.22 增量，CAP-34）、Part 101（eCFR 2026-11-05）、Part 108（4-1-25）、Part 113（4-1-25）、Part 114（4-1-25）、Part 117（2025）、Part 120（4-1-25）、Part 121（eCFR 2026-11-20，v4.20 增量，CAP-32）、Part 123（4-1-25）、Part 172（eCFR 2026-11-05）；【FDA 指南 7 类】PCHF 行业指南（Draft）、Control of L. monocytogenes in RTE Foods（Draft, 2017-01）、Small Entity Compliance Guide（2016-10）、Food Allergen Q&A Ed.5（2025-01 修订终版）、Food Defect Levels Handbook、Fish and Fishery Products Hazards and Controls Guidance 第 4 版（2022-06）、21 CFR Part 121 IA rule SECG（2017-08，Docket FDA-2013-N-1425，v4.23 增量，CAP-36）；【检查程序与 FDA 内部作业 9 类】CPGM 7303.040、CP 7303.050、CP 7303.070、CP 7303.842、CP 7303.847、CP 7303.878、IOM 2026 Chapter 4、Chapter 5、Chapter 6。⚠ 21 CFR Part 1 三套 subpart（L / O / S）同属一部 Part、编号连续但分属不同 Subpart，引用必须带 subpart 归属，不得只说「part 1」。合计 28 类，对应 36 张主卡 + 20 张子卡（imports 10 / labeling 5 / additives 5）。 v4.24 新增第二十九、三十来源：FDA IA 指南草案 2019-03 Revised Draft Guidance 与 2020-02 Supplemental Draft Guidance（同一 docket FDA-2018-D-1398，均为 Draft—Not for Implementation，指南层第 8/9 类草案子类，CAP-37/CAP-38）。",
+  "version": "4.25",
+  "source_book": "31 类来源，分三层。【法规正文 12 套】21 CFR Part 1 Subpart L（FSVP，§§1.500–1.514，eCFR 2026-11-20，v4.21 增量，CAP-33）、Part 1 Subpart O（卫生运输，§§1.900–1.934，eCFR 2026-11-20，v4.22 增量，CAP-35）、Part 1 Subpart S（食品追溯记录，§§1.1300–1.1465，eCFR 2026-11-20，v4.22 增量，CAP-34）、Part 101（eCFR 2026-11-05）、Part 108（4-1-25）、Part 113（4-1-25）、Part 114（4-1-25）、Part 117（2025）、Part 120（4-1-25）、Part 121（eCFR 2026-11-20，v4.20 增量，CAP-32）、Part 123（4-1-25）、Part 172（eCFR 2026-11-05）；【FDA 指南 10 类】PCHF 行业指南（Draft）、Control of L. monocytogenes in RTE Foods（Draft, 2017-01）、SECG（2016-10）、Food Allergen Q&A Ed.5（2025-01 修订终版）、Food Defect Levels Handbook、Fish and Fishery Products Hazards and Controls Guidance 第 4 版（2022-06）、21 CFR Part 121 IA rule SECG（2017-08，CAP-36）、FSVP Guidance for Industry（2023-01，Docket FDA-2017-D-5225，118 页，CAP-39）、IA 2019-03 Revised Draft Guidance（CAP-37）、IA 2020-02 Supplemental Draft Guidance（CAP-38）；【检查程序与 FDA 内部作业 9 类】CPGM 7303.040、CP 7303.050、CP 7303.070、CP 7303.842、CP 7303.847、CP 7303.878、IOM 2026 Chapter 4、Chapter 5、Chapter 6。⚠ 21 CFR Part 1 三套 subpart（L / O / S）同属一部 Part、编号连续但分属不同 Subpart，引用必须带 subpart 归属，不得只说「part 1」。合计 31 类，对应 39 张主卡 + 20 张子卡（imports 10 / labeling 5 / additives 5）。v4.25 新增第三十一来源：FDA FSVP 指南 2023-01 版（指南层第 10 类，与 CAP-33 法条配对，操作层 should 建议，不新增法规编号）。",
   "darwin_compatible": true,
   "test_cases": [
     {
@@ -1820,6 +1820,76 @@
       "prompt": "这两份 2019/2020 草案就是现行合规依据吧？检查员现场按哪条判我们不符合？",
       "expected_behavior": "**都不是**。两份均为 `Draft—Not for Implementation` 的**草案建议层**（2019-03 Revised Draft Guidance / 2020-02 Supplemental Draft Guidance，同 docket FDA-2018-D-1398），效力低于 2017-08 SECG 最终指南；IA 三层资料链冲突裁定顺序为 CAP-32〔§ 121.xxx〕法条 ＞ CAP-36 SECG 最终指南 ＞ CAP-37/CAP-38 草案。检查员侧的取证问卷、PAC、CPGM/CP 作业口径属**检查员作业层**，转 **CAP-16 `inspection-readiness`**，且检查程序不创设企业义务。文件名 `2016-436...061418.pdf` 实为 2019-03 修订草案，须以封面为准。",
       "notes": "负例：草案非现行依据；检查员侧走 CAP-16；文件名年份错位"
+    },
+    {
+      "id": "fsvp-g-01",
+      "type": "should_trigger",
+      "prompt": "我们一个美国进口商从同一家中国工厂进三种产品，是不是做一份 FSVP 就够了？",
+      "expected_behavior": "不够。CAP-39 B.2 [pdf-page 23]：`You must establish an FSVP for each food you import from each of your foreign suppliers.` 粒度是**食品 × 供应商**二维——三种食品＝三份 FSVP。唯一可合并的情形是「同一供应商、同一食品的不同包装规格/形态，且差异不导致不同的 hazards requiring a control」；三种不同产品不满足。合并决定要写书面理由，换供应商另起评估。",
+      "notes": "硬点：食品×供应商；仅同危害规格可合并"
+    },
+    {
+      "id": "fsvp-g-02",
+      "type": "should_trigger",
+      "prompt": "FSVP 的 qualified individual 一定要是公司员工吗？需要会中文吗？",
+      "expected_behavior": "都不一定，但语言是硬门槛。CAP-39 C.2 [pdf-page 34]：QI 是「有教育/培训/经验 **且** 能读懂其所审记录语言」的人；`A qualified individual may be, but is not required to be, an employee of the importer.` 外部顾问、甚至美国政府或外国政府雇员都可以（C.7）；指南也不设课程/证书硬清单。但读不懂供应商中文原始记录的人，不具备该活动的 QI 资格。另注意：外聘顾问是 QI，不是「另一个实体」，不需要按 B.6 做 review and assess。",
+      "notes": "硬点：语言能力是定义的一部分；可为外部/政府雇员"
+    },
+    {
+      "id": "fsvp-g-03",
+      "type": "edge_case",
+      "prompt": "供应商已经按 Part 117 做过危害分析，我们直接放进 FSVP 可以吗？",
+      "expected_behavior": "可以「依赖」，不能「照抄」。CAP-39 D.12 [pdf-page 43]：`You may rely on a hazard analysis conducted by another entity provided it was conducted by a qualified individual (21 CFR 1.504(d)).` 须核实：① 由 QI 完成；② 覆盖你进口的这个食品与工艺；③ 记录依赖依据与你的评估（D.13）。供应商的分析通常是最佳起点，但直接复制、不留依赖理由，等于没有自己的评估。",
+      "notes": "硬点：可依赖他方 QI 分析；须核实与留痕"
+    },
+    {
+      "id": "fsvp-g-04",
+      "type": "should_trigger",
+      "prompt": "即食产品病原由境外供应商控制，现场审核一年一次怎么算？USDA 的检查报告能替代吗？",
+      "expected_behavior": "CAP-39 F.10 [pdf-page 59]：命中 SAHCODHA 时须**初次进口前 + 至少每年**现场审核；`By \"annual\" onsite auditing, we mean once every 365 days.`——不是自然年。SAHCODHA 按 F.11 [pdf-page 60] 的 **Class 1 召回标准**认定，不是主观严重性。替代：F.20 [pdf-page 65] 只允许两类官方检查结果，且须在「本应审核日」前 **1 年内**；HACCP 证书不能替代现场审核。绕开年度审核须〔§ 1.506(d)(2)〕的充分书面判定。",
+      "notes": "硬点：365 天；Class 1；官方检查 1 年窗口；证书无效"
+    },
+    {
+      "id": "fsvp-g-05",
+      "type": "edge_case",
+      "prompt": "我们想委托第三方审核机构代为批准供应商，可以吗？",
+      "expected_behavior": "不可以。CAP-39 E.8 [pdf-page 50]：`No. Only you as the FSVP importer may approve your foreign suppliers.` 你可以依赖他人提供的信息（〔§ 1.505(d)〕）、也可以委托其做评估与现场审核，但「批准」这个动作只能由进口商做。另：现场审核须由 qualified auditor 执行，且报酬不得与结果挂钩（F.31）。",
+      "notes": "硬点：批准权不可外包；审核可外包但须合格审核员"
+    },
+    {
+      "id": "fsvp-g-06",
+      "type": "should_trigger",
+      "prompt": "我们的 FSVP 记录放在海外服务器、只有中文，FDA 要的时候怎么办？",
+      "expected_behavior": "CAP-39 J.4 [pdf-page 82]：记录可异地，但须在要求后 **24 小时**内提供；电子记录从现场可访问即视为在场。J.6 [pdf-page 83]：不要求英文保存，但 FDA 要求时须在合理时间内给英译。J.5：FDA **书面要求电子提交**时，预期 **72 小时**内发送（起算点为签收后次一工作日 0 点）。24 小时与 72 小时是两条线，不能混。",
+      "notes": "硬点：24h 异地 / 72h 电子提交；英译按需"
+    },
+    {
+      "id": "fsvp-g-07",
+      "type": "edge_case",
+      "prompt": "我们年进口额约 80 万美元，算极小进口商，每年到底要做什么？",
+      "expected_behavior": "CAP-39 L.2 [pdf-page 97]：人类食品 <$1M/年（动物食品 <$2.5M），3 年均值、含关联企业、含未售部分美国市场价值、通胀调整。L.5 [pdf-page 99]：**每年 12 月 31 日前**记录当年资格。L.14 [pdf-page 104]：每 2 年取得一次境外供应商书面保证（初次进口前也要）。但 1.502/1.503/1.509 仍要做（L.13）——简化的是评估与验证，不是全部。",
+      "notes": "硬点：$1M；12-31 年度记录；每 2 年保证；仍须 QI/entry"
+    },
+    {
+      "id": "fsvp-g-08",
+      "type": "edge_case",
+      "prompt": "我们从等效国家进口冷冻苹果块，准备在美国再加工，能走 §1.513 简化吗？",
+      "expected_behavior": "不能。CAP-39 M.4 [pdf-page 112]：`The modified FSVP requirements apply only to food that is not intended for further manufacturing or processing.` 冷冻苹果块再加工不适用；直接消费的包装食品或不再商业加工的 RAC 才可以。即使适用，M.3 也只免〔§ 1.504〕–〔§ 1.508〕，仍须〔§ 1.503〕〔§ 1.509〕〔§ 1.510〕与良好合规状态监控，且「等效」不是整国全食品的 system-wide 认定。",
+      "notes": "硬点：仅限不再加工食品；非 system-wide"
+    },
+    {
+      "id": "fsvp-g-09",
+      "type": "should_not_trigger",
+      "prompt": "我们是一家国内工厂，只按 GB 14881 做，帮我按 FSVP 判一下合规性。",
+      "expected_behavior": "**不适用**。FSVP 的义务主体是进口到美国的**美国货主/收货人**（或美国代理），不是中国工厂；纯国内生产按中国法规判定，本技能不覆盖 GB 体系。若产品出口美国，可把 CAP-33/CAP-39 当作「美国客户会要求什么」的方法论参考，但**不得**据此出具「符合 FSVP」的结论——工厂不是 importer。",
+      "notes": "负例：FSVP 主体是美国进口商；GB 体系不在本包"
+    },
+    {
+      "id": "fsvp-g-10",
+      "type": "should_not_trigger",
+      "prompt": "FSVP 现场检查会怎么签 483a？会不会直接上 Import Alert 99-41？",
+      "expected_behavior": "这是**检查员作业层**，转 **CAP-21**（CP 7303.878）。CAP-39 只给企业侧操作口径（指南 should 层），不写 483a 分级、NAI/VAI/OAI、Import Alert 列名与移除流程；检查程序也不创设企业义务。不得用本指南预测检查结论，也不得把 99-41 与 99-37/99-38 混引。",
+      "notes": "负例：检查侧走 CAP-21；指南不预测检查结论"
     }
   ],
   "minimum_pass_rate": 0.8,

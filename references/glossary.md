@@ -4330,6 +4330,8 @@
   - v4.23
   - SECG
   - 指南建议层
+  - 培训资格
+
 - id: t367
   title: Key Activity Types (KATs) / 关键活动类型
   type: term
@@ -4338,10 +4340,13 @@
     "The four KATs are: bulk liquid receiving and loading, liquid storage and handling, secondary ingredient handling, and mixing and similar activities."
 
   summary: "**四类**（不是七类），源于 FDA 对 50 余次 VA 的分析；落入一类或多类即 actionable process step，不落入即无需缓解策略。与 CAP-38 FDMSD 的**七大类**是两套分类，不可混答。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - KATs
-  - CAP-37/r/n/r/n- id: t368
+  - CAP-37
+
+- id: t368
   title: KATs 已内含三要素
   type: term
   source_chapter: Revised Draft Guidance Ch.2.F [pdf-page 35]
@@ -4349,10 +4354,13 @@
     "Note that if you are using KATs to conduct a VA, you do not need to separately consider the three fundamental elements because they are already incorporated into the KAT approach."
 
   summary: "用 KATs 做评估就**不必**再逐点单独打三要素分；只有 Hybrid 才对部分步骤深挖。把 KATs 与三要素叠加成双重评估是重复劳动。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - VA method
-  - CAP-37/r/n/r/n- id: t369
+  - CAP-37
+
+- id: t369
   title: inside attacker（内部攻击者）
   type: term
   source_chapter: Revised Draft Guidance Ch.2.F.1.a [pdf-page 36]
@@ -4360,10 +4368,13 @@
     "Failing to consider the possibility of an inside attacker likely would lead to artificially low scores for each of the fundamental elements and adversely affect identification of significant vulnerabilities."
 
   summary: "每个要素都须考虑内部人员可能性；漏评会整体压低分数并漏判显著脆弱性。写「不适用」直接不成立（法条在〔§ 121.130(b)〕）。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - inside attacker
-  - CAP-37/r/n/r/n- id: t370
+  - CAP-37
+
+- id: t370
   title: 14-25 灰区（sum score）
   type: term
   source_chapter: Revised Draft Guidance Ch.2.G.1 [pdf-page 59]
@@ -4371,10 +4382,13 @@
     "When a process step sum score is within 14-25, whether significant vulnerabilities are present depends on the nature of the vulnerability at the process step under evaluation and the contribution of each of the three elements in each case."
 
   summary: "≥26 预期显著、≤13 预期非显著、14–25 须逐案逐要素解释——全部出自**草案表格**，法规〔§ 121.130〕没有任何分数阈值。灰区是解释最详细的区间。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - 评分非法规
-  - CAP-37/r/n/r/n- id: t371
+  - CAP-37
+
+- id: t371
   title: hybrid approach（混合方法）
   type: term
   source_chapter: Revised Draft Guidance Ch.2.H [pdf-page 64]
@@ -4382,10 +4396,13 @@
     "In the hybrid approach, a facility first assesses each point, step, or procedure to identify steps that fit within any of the four key activity types."
 
   summary: "[New March 2019]：先用 KATs 快筛，再对需进一步判断的步骤用三要素深挖；不是两套结果取并集，**可能比纯 KAT 识别出更少的 APStep**。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - hybrid
-  - CAP-37/r/n/r/n- id: t372
+  - CAP-37
+
+- id: t372
   title: existing measures（既有措施）
   type: term
   source_chapter: Revised Draft Guidance Ch.3.E [pdf-page 76]
@@ -4393,10 +4410,13 @@
     "Generally, such measures are not, by nature, inherent characteristics of the process step's operation and the VA should not consider these practices when identifying whether the process step is an actionable process step."
 
   summary: "因质量/工安而设、非工艺固有的措施在 VA 阶段**不纳入**，留到策略阶段评估；若依赖其降低脆弱性，须识别为缓解策略并配管理组件。与 inherent characteristics 方向相反。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - existing measures
-  - CAP-37/r/n/r/n- id: t373
+  - CAP-37
+
+- id: t373
   title: exception records（例外记录）
   type: term
   source_chapter: Revised Draft Guidance Ch.4.F [pdf-page 93]
@@ -4404,10 +4424,13 @@
     "In some cases, you can document monitoring of a mitigation strategy with a record of when the mitigation strategy is not functioning, or operating, as intended."
 
   summary: "只在**部分情形**可用：自动化持续监控、人员持续看守可行；静态且非持续的措施（如罐口锁）须肯定记录。不可把例外记录当普适减负。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - exception records
-  - CAP-37/r/n/r/n- id: t374
+  - CAP-37
+
+- id: t374
   title: food defense corrective actions（食品防御纠正措施）
   type: term
   source_chapter: Supplemental Draft Guidance Ch.5.C [pdf-page 5]
@@ -4415,10 +4438,13 @@
     "Corrective actions are taken after food defense monitoring or verification determines that a mitigation strategy is not operating as intended."
 
   summary: "由监控**或**验证判定策略未按预期运行触发；两层目标是纠正已发生问题 + 必要时降低复发。**不承担** PCHF〔§ 117.150(a)(2)(iii)(iv)〕的全部受影响食品评估与拦截义务。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - corrective actions
-  - CAP-38/r/n/r/n- id: t375
+  - CAP-38
+
+- id: t375
   title: food defense verification（食品防御验证）
   type: term
   source_chapter: Supplemental Draft Guidance Ch.6.C.3 [pdf-page 17]
@@ -4426,10 +4452,13 @@
     "You must verify that mitigation strategies are properly implemented and are significantly minimizing or preventing the significant vulnerabilities. (21 CFR 121.150(a)(3))."
 
   summary: "四类验证活动之一，要求最高：须记录审查**加**其他适当活动；用 (a)(3)(ii) 其他验证活动须有含频次的书面程序并写进 FDP〔§ 121.150(b)〕。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - verification
-  - CAP-38/r/n/r/n- id: t376
+  - CAP-38
+
+- id: t376
   title: FDMSD（食品防御缓解策略数据库）
   type: term
   source_chapter: Supplemental Draft Guidance App.2 [pdf-page 44]
@@ -4437,10 +4466,151 @@
     "The FDMSD is intended as a starting point for facilities to consider when identifying potential mitigation strategies. Facilities can customize and tailor strategies listed in the FDMSD to apply to their specific circumstances. Use of the FDMSD is voluntary."
 
   summary: "**自愿使用**、只是起点、可定制、非穷尽清单；七大类（含 KAT）× 42 条策略。KAT 类下无 points/steps/procedures，与 CAP-37 的四类 KATs 不可混答。"
-  tags:/r/n  - v4.24
+  tags:
+  - v4.24
   - 草案建议层
   - FDMSD
-  - CAP-38/r/n/r/n  - 培训资格
+  - CAP-38
+
+- id: t377
+  title: FSVP Guidance（2023-01 版）
+  type: term
+  source_chapter: FSVP Guidance I [pdf-page 2]
+  source_quote: |
+    "This guidance represents the current thinking of the Food and Drug Administration (FDA, the Agency, or we) on this topic. It does not establish any rights for any person and is not binding on FDA or the public."
+
+  summary: "FDA 定稿型指南的标准声明：`current thinking` 现在时，无草案的 `when finalized`；`should` 只是建议。义务仍回〔§ 1.5xx〕（CAP-33）。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - FSVP
+  - CAP-39
+
+- id: t378
+  title: each food × each foreign supplier（FSVP 粒度）
+  type: term
+  source_chapter: FSVP Guidance B.2 [pdf-page 23]
+  source_quote: |
+    "You must establish an FSVP for each food you import from each of your foreign suppliers."
+
+  summary: "**二维粒度**：食品 × 供应商；同一供应商供三种食品＝三份。但书：同一供应商、同一食品的不同包装规格，若危害相同可合并一份。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - 粒度
+  - CAP-39
+
+- id: t379
+  title: qualified individual（FSVP 下的 QI）
+  type: term
+  source_chapter: FSVP Guidance C.2 [pdf-page 34]
+  source_quote: |
+    "A qualified individual is a person who has the education, training, or experience (or a combination of these) necessary to perform an activity required under the FSVP regulation and can read and understand the language of any records that the person must review in performing this activity."
+
+  summary: "两半句：教育/培训/经验 **＋** 能读懂所审记录的语言。可以是外部顾问或政府雇员，不必是进口商员工；但指南不设课程/证书硬清单。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - QI
+  - CAP-39
+
+- id: t380
+  title: SAHCODHA hazard
+  type: term
+  source_chapter: FSVP Guidance F.11 [pdf-page 60]
+  source_quote: |
+    "SAHCODHA hazards are those for which a recall of a violative product posing such a hazard is designated as "Class 1" under 21 CFR 7.3(m)(1)"
+
+  summary: "判定锚点是 **Class 1 召回标准**（合理概率导致严重健康后果或死亡），不是主观严重性；命中且危害由供应商控制 → 初次进口前 + 每年现场审核。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - SAHCODHA
+  - CAP-39
+
+- id: t381
+  title: 「每年」现场审核＝365 天
+  type: term
+  source_chapter: FSVP Guidance F.10 [pdf-page 59]
+  source_quote: |
+    "By "annual" onsite auditing, we mean once every 365 days."
+
+  summary: "**每 365 天一次**，不是每个自然年一次；两次审核间隔超过 365 天即断档。替代须〔§ 1.506(d)(2)〕的书面判定。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - annual audit
+  - CAP-39
+
+- id: t382
+  title: line entry（报关条目）
+  type: term
+  source_chapter: FSVP Guidance I.2 [pdf-page 78]
+  source_quote: |
+    "A line entry of a food offered for importation into the United States represents a portion of a shipment that is listed as a separate item on an import entry document."
+
+  summary: "报关单上的**独立条目**，不等于「一票货」；混装一票多行即多行都要报进口商名称/邮箱/UFI。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - entry
+  - CAP-39
+
+- id: t383
+  title: 72 小时（电子提交记录）
+  type: term
+  source_chapter: FSVP Guidance J.5 [pdf-page 83]
+  source_quote: |
+    "We will generally expect you to send the FSVP records to FDA within 72 hours of receipt of our request."
+
+  summary: "FDA **书面要求**电子提交时的预期时限；起算点为签收后次一工作日 0 点。与异地记录 24 小时送达是两条线。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - records
+  - CAP-39
+
+- id: t384
+  title: not processed to control [identified hazard]（随货披露）
+  type: term
+  source_chapter: FSVP Guidance G.3 [pdf-page 73]
+  source_quote: |
+    "You must disclose in documents accompanying the food, in accordance with the practice of the trade, that the food is "not processed to control [identified hazard]"."
+
+  summary: "五种免验证情形的共同对价；载体可为标签、提单、批次 COA 等。生物危害可写类属，化学/物理危害须具体到危害。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - disclosure
+  - CAP-39
+
+- id: t385
+  title: 同等保护水平不对标 CGMP
+  type: term
+  source_chapter: FSVP Guidance B.5 [pdf-page 24]
+  source_quote: |
+    "The "same level of public health protection" provision does not apply to the CGMP requirements in 21 CFR parts 117 and 507."
+
+  summary: "〔§ 1.502(a)〕的标尺只适用于**实施 §418** 的条款（Part 117 Subpart C/G、Part 507 Subpart C/E）；供应商「符合 CGMP」不是 FSVP 验证的充分内容。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - same level
+  - CAP-39
+
+- id: t386
+  title: qualified auditor（合格审核员）
+  type: term
+  source_chapter: FSVP Guidance F.15 [pdf-page 61]
+  source_quote: |
+    "An onsite audit of a foreign supplier must be performed by a qualified auditor, as defined in 21 CFR 1.500 (21 CFR 1.506(e)(1)(i)(A))."
+
+  summary: "现场审核只能由**合格审核员**做；审核须考虑适用法规并审书面食品安全计划及实施（F.16）。HACCP 证书不能替代现场审核。"
+  tags:
+  - v4.25
+  - 指南建议层
+  - auditor
+  - CAP-39
 
 ```
 
@@ -4449,7 +4619,7 @@
 - [x] 全部条目回 source.md 原文核验（Introduction III.A 150–372 行、III.B 374–610 行、Ch3 3278–3400 行、Ch4/6/11/14/15/16 及 Appendix 3 18790–18845 行）
 - [x] 区分法定定义（21 CFR 117.3）与指南自定义（III.B / 各章 Terms 表）——用 tags 标注
 - [x] 不做筛选：三层级 hazard 词族、五类预防控制、管理组件、过敏原、供应链、化学、召回、酸化、卫生全覆盖
-- [x] 130 条（原始 84 条 + 21 CFR Part 117 增量 1 条 + L.mono 指南 XIX Glossary 增量 15 条 + SECG 增量 10 条 + v4.24 IA 两份草案增量 10 条 t367–t376；按"宁错杀"原则超额收录，多为同一词条的法定/自定义双轨或成对辨析条目）
+- [x] 140 条（原始 84 条 + 21 CFR Part 117 增量 1 条 + L.mono 指南 XIX Glossary 增量 15 条 + SECG 增量 10 条 + v4.24 IA 两份草案增量 10 条 t367–t376 + v4.25 FSVP 指南增量 10 条 t377–t386；按"宁错杀"原则超额收录，多为同一词条的法定/自定义双轨或成对辨析条目）
 - [x] 第三来源《Control of Listeria monocytogenes in RTE Foods (Draft, 2017-01)》术语 t86–t100 已并入；t64 与 t98 为同源词条的通用定义/专项精确定义双轨，已互链；harborage site / lethality treatment / operating limits / prerequisite programs / cleaning-sanitize / correction / validation / verification / FSP 等已有等价条目，不重复新增 id
 - [x] 第四来源 FDA《Small Entity Compliance Guide》(2016-10) 术语 t101–t106 已并入；SECG 章节号与〔§ 117.xxx〕分列标注，四层效力栈见 cgmp-compliance-guide 卡；allergen cross-contact 已有既有条目，不重复新增 id
 - [x] SECG 三处已知简化（供应商强制现场审核、qualified facility 双向通知、撤销豁免完整程序）与 § 117.5(k) 五类不适用情形已补为 t107–t110，均标注 SECG 未展开之处
@@ -4657,7 +4827,7 @@
 
 ## v4.23 增量术语 — FDA 21 CFR Part 121 IA rule SECG（2017-08，t357–t366）
 
-> 本段收 10 条最易造成效力层、门槛或资格错判的词条，已并入上方 YAML 块（t357–t366 / t367–t376，全表 376 条）。这些定义是 Part 121 的**法规正文定义**（SECG VII 章逐字重印），但本卡的引文来自**指南建议层**；引用时应回指〔§ 121.3〕，并写明指南出处。[pdf-page N] 采用本件 0-based 提取件标记（封面 0、正文自 3 起）。
+> 本段收 10 条最易造成效力层、门槛或资格错判的词条，已并入上方 YAML 块（t357–t366 / t367–t376，全表 386 条）。这些定义是 Part 121 的**法规正文定义**（SECG VII 章逐字重印），但本卡的引文来自**指南建议层**；引用时应回指〔§ 121.3〕，并写明指南出处。[pdf-page N] 采用本件 0-based 提取件标记（封面 0、正文自 3 起）。
 
 | 术语 | 条款 / SECG 章 | 浓缩释义 | 常见误读 |
 |---|---|---|---|
@@ -4676,6 +4846,12 @@
 
 ## v4.24 增量术语 — FDA IA 两份指南草案（2019-03 / 2020-02，t367–t376）
 
-> 本段收 10 条最易造成方法层/效力层错判的词条，已并入上方 YAML 块（t367–t376，全表 376 条）。两份文件均为 `Draft—Not for Implementation` 草案，引用写 `Revised Draft Guidance 章.节 [pdf-page N]` / `Supplemental Draft Guidance 章.节 [pdf-page N]`，**不得当 FDA 最终定论或合规依据**；法条仍回指〔§ 121.xxx〕（CAP-32）。10/10 逐字命中且页码一致。
+> 本段收 10 条最易造成方法层/效力层错判的词条，已并入上方 YAML 块（t367–t376，全表 386 条）。两份文件均为 `Draft—Not for Implementation` 草案，引用写 `Revised Draft Guidance 章.节 [pdf-page N]` / `Supplemental Draft Guidance 章.节 [pdf-page N]`，**不得当 FDA 最终定论或合规依据**；法条仍回指〔§ 121.xxx〕（CAP-32）。10/10 逐字命中且页码一致。
 
 > 高频但未单列：**sum score ≥26 / ≤13 / 14–25**（全部是草案工具，法规无分数阈值）、**penetration audit**（可同时满足 §121.150(a)(1)(a)(2)(a)(3)，但程序与频率必须书面写进 FDP）、**$11,011,028**（$10M 在 2018 年的通胀调整示例值，每年变化）。
+
+## v4.25 增量术语 — FDA FSVP 指南（2023-01，t377–t386）
+
+> 本段收 10 条最易造成 FSVP 操作层错判的词条，已并入上方 YAML 块（t377–t386，全表 386 条）。引用写 `FSVP Guidance 节.问 [pdf-page N]`，法条仍回〔§ 1.5xx〕（CAP-33）；指南为 should 层，不得写成义务。10/10 逐字命中且页码一致。
+
+> 高频但未单列：**365 天 vs 自然年**、**72 小时 vs 24 小时**、**每 2 年保证 vs 每年 12-31 记录**、**§1.513 非 system-wide**。

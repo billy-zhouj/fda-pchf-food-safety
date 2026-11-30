@@ -495,3 +495,19 @@
 - **仍未收**：Part 121 合规日期延期史与相关 FR 公告、Food Defense Plan Builder 操作、CARVER + Shock、DHS 风险评估内容、食品防护专项检查程序（CP）、FDA 认可的标准化课程目录、21 CFR part 1 其余 subparts A–K/M–R 正文。
 - **测试**：新增 10 条用例（5 `should_trigger` / 3 `edge_case` / 2 `should_not_trigger`），钉住草案层级、KATs 四类、评分阈值非法规、Hybrid 不取并集、纠正措施与 PCHF 分流、penetration audit 书面程序、部分再分析不重启时钟、两套 2 年、FDMSD 自愿使用与 $11,011,028 示例值，以及负例（EMA 走 CAP-06、检查员侧走 CAP-16）。
 - **审计轨迹**：源件如上；核验脚本 `checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对（两册页码均为各自 0-based 提取件标记，封面 0，互不可混）。
+
+## v4.25 追加：第三十一来源 FDA FSVP 指南（2023-01，指南层第 10 类）
+
+> 本节是 v4.25 增量记录；上文各节的 v4.x 规模、「N 类不可混引」与各版「仍未收」均为**历史口径**，保留不改。
+
+- **v4.25 规模**：**39 张主卡 + 10 张 imports 子卡 + 5 张 labeling 子卡 + 5 张 additives 子卡 / 386 条术语（YAML 块 t01–t386）/ 三十一类来源 / 十二套法规编号（本版不新增编号）**。
+- **第三十一来源**：**FDA, Office of Regulatory Affairs / CFSAN / CVM，《Foreign Supplier Verification Programs for Importers of Food for Humans and Animals: Guidance for Industry》**，**January 2023**，Docket `FDA-2017-D-5225`，**118 页**，A–N 十四节、240 余个问答（`Contains Nonbinding Recommendations`）。文本用 `current thinking` 现在时、无草案的 `when finalized`，本卡据文本形态称 **2023-01 现行版**；**未**据文件名或外部记忆推断它与 2018 年草案的替代关系。
+- **新增 CAP-39 `fsvp-guidance-2023`**：与 CAP-33（§§ 1.500–1.514 法条正文）配对，补「怎样算做到」的操作层；与 CAP-21（CP 7303.878 检查员侧）严格分层。全卡 51 段引文，**51/51 逐字命中且页码一致**；术语 t377–t386 **10/10 命中**。
+- **本件补的是操作粒度而非新义务**：① 计划粒度 `each food × each foreign supplier`，仅「危害相同」的不同包装规格可合并（B.2）；② 集团总部可作 importer 统一建 FSVP，entry 报总部 UFI（B.3）；③ QI 定义含「能读懂所审记录的语言」，可为外部顾问或政府雇员，指南不设课程/证书硬清单（C.1/C.2/C.7）；④ 危害分析书面无条件、可依赖他方 QI 分析但须核实覆盖范围并留痕（D.2/D.12）；⑤ 四因素评估 + 新信息迅速重评 + 3 年兜底，旧批准流程须按〔§ 1.505(a)〕重做（E.1/E.9/E.15）；⑥ **批准权不可外包**（E.8）。
+- **验证与记录的操作锚点**：SAHCODHA 按 **Class 1 召回**标准认定（F.11），命中且危害由供应商控制 → **初次进口前 + 每 365 天**现场审核（F.10）；官方检查结果仅在 1 年内可替代（F.20），HACCP 证书不可替代；供应商自证仍不构成验证（抽样除外）；报酬不得挂钩结果（F.31）。入境不审记录但**每条 line entry** 必报名称/邮箱/UFI（I.1/I.2）；记录 2 年、程序停用后再 2 年、异地 **24 小时**、书面要求电子提交 **72 小时**、不强制英文保存但须按需英译（J.1–J.6）。
+- **简化路径的边界**：极小进口商 $1M（动物 $2.5M，3 年均值、含关联企业与未售市值）→ 每年 **12 月 31 日**前记录资格 + **每 2 年**书面保证（L.2/L.5/L.14）；小境外供应商资格保证也是每年 12-31，与「每 2 年」的验证保证是两套；§1.513 只限**不再进一步加工**的食品，且「等效/可比」是具体项目级、**非 system-wide**（M.2/M.4）。
+- **七类纠偏**：① FSVP 主体是美国进口商，中国工厂不是 importer；② juice/seafood 是换轨不是免除；③ deemed compliance 仍须〔§ 1.509〕；④ 「同等保护水平」不对标 CGMP（B.5）；⑤ 含肉不一定归 USDA——低于 FMIA 阈值反而落回 FSVP（A.42）；⑥ 多组「2 年/3 年/24 小时/72 小时」对象不同；⑦ 指南是 should 层，不得写成法条或用来预测检查结论。
+- **不可逐字引用区**：Table 1（缩写）与 Table 2（简称）为多栏表（pdf-page 3–4），只可转述；正文各页页眉页脚不作引文；跨页句（如 D.2 的 `A hazard analysis must be written,` 在 p38 末尾、续句在 p39）须按页拆引，不得拼成一条引文。
+- **仍未收**：FSVP Implementation Work Instructions / Inspection Protocol guidance tabs、FSVP 模板与示例记录、ACE/CBP 与 DUNS 操作、Import Alert 99-41 全文、FSVP 执法自由裁量个案、Part 111 膳食补充剂 CGMP 实体要求。
+- **测试**：新增 10 条用例（5 `should_trigger` / 3 `edge_case` / 2 `should_not_trigger`），钉住二维粒度、QI 语言门槛、危害分析可依赖不可照抄、365 天与 Class 1、批准权不可外包、24h/72h 双时限、极小进口商年度动作、§1.513 仅限不再加工，以及负例（国内 GB 体系、检查员 483a 走 CAP-21）。
+- **审计轨迹**：源件 `G://下载//FDA-FSVP-Guidance-January2023-12162022-1300.pdf`（118 页），pypdf 逐页提取至 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/fsvp-guidance-2023/`；`checkcard.py` 51/51 命中；术语核验脚本 10/10。
