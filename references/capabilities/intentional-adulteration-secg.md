@@ -2,7 +2,7 @@
 
 *来源分层：本卡取用**单份 FDA 指南**——FDA, Center for Food Safety and Applied Nutrition, 《Mitigation Strategies to Protect Food Against Intentional Adulteration: What You Need to Know About the FDA Regulation — Guidance for Industry, Small Entity Compliance Guide》，**August 2017**，Docket `FDA-2013-N-1425`，23 页（`Contains Nonbinding Recommendations`）。它是**指南建议层**：指南本身不创设法律责任、不绑定 FDA 或公众，`should` 只表示建议；**但它转述的 21 CFR Part 121 规则本身有完全法律效力**（`The rule is binding and has the full force and effect of law`）。凡引自本指南的白话问答/表格，出处写 `SECG 章.节 / Table N`；凡属法定义务，仍回指〔§ 121.xxx〕，**两种标识不可互换**。*
 
-*⚠ **效力层与版本口径**：本卡是 v4.23 为本包新增的**第二十八来源**、FDA 指南层**第 7 类**，与 CAP-32 `intentional-adulteration-defense`（21 CFR Part 121 法规正文，第二十四来源 / 第九套编号）是**配对而非合并**：CAP-32 给法条、本卡给 FDA 的白话判定问答与培训分档表。两者冲突时**以法规正文为准**。本卡与〔§ 117.130〕危害分析无任何互引关系；本卡不覆盖 CARVER + Shock、Food Defense Plan Builder 操作、食品防护专项检查程序，也不覆盖**经济利益驱动掺假（EMA，走 CAP-06）**。全包现为**二十八类来源不可混引**，其中法规正文仍为**十二套编号**（本件不新增编号）。*
+*⚠ **效力层与版本口径**：本卡是 v4.23 为本包新增的**第二十八来源**、FDA 指南层**第 7 类**，与 CAP-32 `intentional-adulteration-defense`（21 CFR Part 121 法规正文，第二十四来源 / 第九套编号）是**配对而非合并**：CAP-32 给法条、本卡给 FDA 的白话判定问答与培训分档表。两者冲突时**以法规正文为准**。本卡与〔§ 117.130〕危害分析无任何互引关系；本卡不覆盖 CARVER + Shock、Food Defense Plan Builder 操作、食品防护专项检查程序，也不覆盖**经济利益驱动掺假（EMA，走 CAP-06）**。全包现为**三十一类来源不可混引**，其中法规正文仍为**十二套编号**（本件不新增编号）。*
 
 *⚠ **页码与表格口径**：与法规卡不同，本卡的 `[pdf-page N]` 采用**本件提取件标记**（封面为 `pdf-page 0`、目录 1–2、正文自 3 起），**不是 PDF 阅读器显示的页码**，也不是 CAP-32 的页码基准。含表格页 6/7/8/9/13/14/20，多栏页 2/3/8/13/15/17/20/21；跨栏处不可按视觉行序引。Table 6 中 supervisors 一行的第三个要点在提取件中为空（疑似原 PDF 截断），本卡不补写、须回原件核对。*
 
@@ -356,7 +356,7 @@
 
 **Step 9 — 记录按对象分别建台账。** 一般记录制备起 2 年、计划停用后 2 年、豁免支撑记录留设施；计划始终现场，其余异地 24 小时；同步创建，不得补记。
 
-**Step 10 — 收尾声明。** 每条指南结论标 `SECG 章.节 [pdf-page N]`，每条法条结论标〔§ 121.xxx〕；方法学、Plan Builder、专项 CP、EMA、延期史一律标「转引未收」。全包现为**二十八类来源不可混引**、十二套法规编号；本卡不新增编号，只新增 FDA 指南第 7 类。
+**Step 10 — 收尾声明。** 每条指南结论标 `SECG 章.节 [pdf-page N]`，每条法条结论标〔§ 121.xxx〕；方法学、Plan Builder、专项 CP、EMA、延期史一律标「转引未收」。全包现为**三十一类来源不可混引**、十二套法规编号；本卡不新增编号，只新增 FDA 指南第 7 类。
 
 ## B — 边界
 
@@ -382,6 +382,6 @@
 
 **B11 — 培训表不可简化成「大家都培训一下」。** 四档职责不同：APStep 岗位人员与主管需 qualified individual + 意识培训；编制/评估/识别策略/再分析者需标准化课程或同等工作经验；负责 part 121 合规的主管另需相应教育与经验组合。qualified individual 可以是外部人员。
 
-**B12 — 引用规范（全包统一，二十八类不可混引）。** 法规正文仍为十二套编号〔§ 1 / 101 / 108 / 113 / 114 / 117 / 120 / 121 / 123 / 172.xxx〕+〔§ 1.13xx/1.14xx〕+〔§ 1.9xx〕；FDA 指南为 should 建议层（本件为第 7 类），CPGM／CP／IOM 为检查员视角、不创设企业义务。**Part 1 三套 subpart（L / O / S）引用必须带 subpart 归属**，不得只说「part 1」。
+**B12 — 引用规范（全包统一，三十一类不可混引）。** 法规正文仍为十二套编号〔§ 1 / 101 / 108 / 113 / 114 / 117 / 120 / 121 / 123 / 172.xxx〕+〔§ 1.13xx/1.14xx〕+〔§ 1.9xx〕；FDA 指南为 should 建议层（本件为第 7 类），CPGM／CP／IOM 为检查员视角、不创设企业义务。**Part 1 三套 subpart（L / O / S）引用必须带 subpart 归属**，不得只说「part 1」。
 
 *本卡落地于 v4.23；全包现为二十八类不可混引，共 36 张能力卡（另 20 张子卡）。*
