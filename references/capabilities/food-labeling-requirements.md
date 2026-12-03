@@ -39,7 +39,7 @@
 | **10 ppm (mg/kg)** | 亚硫酸盐「可检出量」阈值：成品中 ≥10 ppm 即不得按 incidental additive 免于配料表申报 | 〔§ 101.100(a)(4)〕[pdf-page 336] | V05 |
 | **below 20 ppm** | 「gluten-free」声明的不可避免麸质上限；不是「无添加」营销词 | 〔§ 101.91(a)(3)〕[pdf-page 331] | V03 |
 | **5 calories / RACC** | 「free」类营养素含量声称的基准门槛之一（水、茶、咖啡等 <5 calories per RACC and per labeled serving） | 〔§ 101.60 / § 101.65〕 | V03 |
-| **50 percent / RACC** | 相对声称（`more` / `light` 等）与「unit 重量 ≤50% RACC 时按 1 或 2 个单元」的分档判据 | 〔§ 101.9(b) / § 101.54 / § 101.56〕 | V02 / V03 |
+| **50 percent / RACC** | 相对声称（`more` / `light` 等）与「unit 重量 ≤50% RACC 时按 1 或 2 个单元」的分档判据；另附 §101.54(c)(1) `10 to 19 percent`（good source）与 §101.54(e)(1)(i) `at least 10 percent more`（more）两档门槛 | 〔§ 101.9(b) / § 101.54(c)(1) / § 101.54(e)(1)(i) / § 101.56〕[pdf-page 21 / 247 / 248] | V02 / V03 |
 | **120 °F** | 自加压容器警示的逐字措辞 `Do not store at temperature above 120 °F` | 〔§ 101.17(a)(1)〕[pdf-page 211] | V04 |
 | **400 Calories / day** | 极低热量蛋白膳食警示的适用门槛 `below 400 Calories per day` | 〔§ 101.17(d)〕 | V04 |
 | **25 grams of soy protein a day** | 大豆蛋白与 CHD 已授权健康声称的模型措辞定量条件 | 〔§ 101.82(e)〕[pdf-page 326] | V03 |
@@ -63,6 +63,12 @@
 >
 > **50 percent / RACC** — 21 CFR § 101.9(b)（§ 101.54 / § 101.56 为相对声称分档，另见）：
 > "if a unit weighs 50 percent or less of the reference amount, the serving size shall be the number of whole units that most closely approximates the reference amount for the product category"
+>
+> **10–19 % / reference amount** — 21 CFR § 101.54(c)(1)（"good source" / "contains" / "provides" 的定量门槛）：
+> "the food contains 10 to 19 percent of the rdi or the drv per reference amount customarily consumed"
+>
+> **at least 10 percent more** — 21 CFR § 101.54(e)(1)(i)（"more" 相对声称的定量门槛，与上条 `10 to 19 percent` 是**不同档**，不可互相代入）：
+> "the food contains at least 10 percent more of the rdi for vitamins or minerals or of the drv for protein, dietary fiber, or potassium (expressed as a percent of the daily value) per reference amount customarily consumed than an appropriate reference food"
 >
 > **120 °F** — 21 CFR § 101.17(a)(1)：
 > "do not store at temperature above 120 °F"

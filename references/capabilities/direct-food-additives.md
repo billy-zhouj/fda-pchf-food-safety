@@ -45,7 +45,7 @@
 | **50 °F / 3 h + 38 °F / 12 h** | 熏后冷却与后续冷链（≤38 °F 维持至食用） | 〔§ 172.177(d)〕[pdf-page 18] | V02 |
 | **1 mL / 500 cm²** | 李斯特菌噬菌体制剂近似施用率（cGMP consistency） | 〔§ 172.785(c)〕[pdf-page 109] | V02 |
 | **0.5 %（w/w）** | 阿斯巴甜在烘焙品/烘焙预混料中的上限（入炉前） | 〔§ 172.804(c)(2)〕[pdf-page 112] | V03 |
-| **3.5 %（片重）** | L-亮氨酸作糖替代片剂润滑剂的上限 | 〔§ 172.804(c)(1)〕/〔§ 172.829(d)〕 | V03 |
+| **3.5 %（片重）** | L-亮氨酸作糖替代片剂润滑剂的上限（阿斯巴甜片 §172.804(c)(1) 与 neotame 片 §172.829(d) **同值同措辞**） | 〔§ 172.804(c)(1)〕[pdf-page 112] /〔§ 172.829(d)〕[pdf-page 125] | V03 |
 | **1.9 mg / 51 RE / 12 IU / 8 µg** | Olestra 每克须补 α-生育酚当量 / 视黄醇当量 / 维 D / 维 K1 | 〔§ 172.867(d)〕[pdf-page 153] | V03 |
 | **0.2 % / 0.02 %** | 甘氨酸作掩蔽剂（成品） / 作单双甘酯稳定剂的上限 | 〔§ 172.812(b)〕[pdf-page 118] | V04 |
 | **20 ppm（以 Sn 计）** | 氯化亚锡用于玻璃罐装芦笋护色的上限 | 〔§ 172.180〕[pdf-page 19] | V01 |
@@ -79,6 +79,9 @@
 >
 > **3.5 %（片重）** — 21 CFR § 172.804(c)(1)：
 > "L-leucine may be used as a lubricant in the manufacture of such tablets at a level not to exceed 3.5 percent of the weight of the tablet"
+>
+> **3.5 %（片重）／neotame 侧同值** — 21 CFR § 172.829(d)：
+> "when neotame is used as a sugar substitute tablet, L-leucine may be used as a lubricant in the manufacture of tablets at a level not to exceed 3.5 percent of the weight of the tablet"
 >
 > **1.9 mg / 51 RE / 12 IU / 8 µg** — 21 CFR § 172.867(d)：
 > "the following vitamins shall be added to foods containing olestra: 1.9 milligrams alpha-tocopherol equivalents per gram olestra … 51 retinol equivalents per gram olestra (as retinyl acetate or retinyl palmitate) … 12 IU vitamin D per gram olestra … 8 µg vitamin K1 per gram olestra"

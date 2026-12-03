@@ -535,4 +535,4 @@
 - **一处统计口径订正（全包连锁 6 个文件）**：Part 172 的 IBR 条款数原写「43 条（27%）」，用 `###§172.x` 分节逐节统计实测为 **39/154＝25.3%**（`incorporated by reference` 全篇出现 79 次，同条款常重复 2 次）。已在 CAP-31、`additives/effect-level-ibr-boundary.md`（2 处）、`cheatsheet.md`、`SKILL.md`（2 处）、`overview.md` v4.19 节同步订正。**五形态分布（80/34/8/11/21）保留原数**，但显式标注为「人工逐条互斥归档口径、脚本无法机械复现、±3 条不影响定性」——不做没有依据的改数。
 - **MANIFEST 扩到 23 张卡**：`check_all.py` 新增两条 paged 映射（food-labeling-requirements → cfr-part101、direct-food-additives → cfr-part172）。
 - **回归**：`python verification/check_all.py` → **23 张卡全绿、0 未命中、0 页码待订正**，字母层命中 5 处（均在 cGMP / seafood 两张 pageless 综合卡，源排版伪影），退出码 0。
-- **仍不可机检的行**：三行无引文块——`50 percent / RACC` 的第二半（§101.54/§101.56 相对声称分档）、`3.5 %（片重）` 的 §172.829(d) 侧、`39/154` 统计行；已分别注明出处，后续若要机检可另补 §101.54 / §172.829 正文引文。
+- **补充引文（同版本内收尾）**：上节遗留的三行边界情形中，两行已补入可机检引文块——`50 percent / RACC` 的相对声称分档补 §101.54(c)(1)「`10 to 19 percent` of the RDI or DRV」（good source，p247）与 §101.54(e)(1)(i)「`at least 10 percent more`」（more，p248）两档（**两档是不同门槛，不可互相代入**）；`3.5 %（片重）` 补 §172.829(d) neotame 侧同值条款（p125，措辞与 §172.804(c)(1) 一致）。两张入口卡引文数由 11/12 增至 **13/13**。仅剩 `39/154` 统计行为派生计数（非条文判据），不补引文，可由提取件脚本复算。
