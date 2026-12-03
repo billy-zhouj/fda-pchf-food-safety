@@ -18,7 +18,7 @@
 > 中文自译：纽甜可作甜味剂与增味剂用于食品一般（肉禽除外），按 cGMP、不超过实现预期技术效果所合理需要的量，且标准身份（section 401）不排除此用途的食品；若作为特殊膳食，须符合 part 105 标签。
 
 > "(b) The additive meets the specifications of the Food Chemicals Codex, 7th ed. (2010), pp. 993-995, which is incorporated by reference."
-> —— 〔§ 172.831(b)〕[pdf-page 127]
+> —— 〔§ 172.831(b)〕[pdf-page 126]
 > 中文自译：三氯蔗糖的规格**整体 IBR** 到 FCC 7th ed. (2010) pp. 993-995——条文本体不含任何 assay/杂质数值，只可引「须符合该文件该版该页」。
 
 > "(c) Olestra may be used in place of fats and oils in prepackaged ready-to-eat savory (i.e., salty or piquant but not sweet) snacks and prepackaged, unpopped popcorn kernels that are ready-to-heat."

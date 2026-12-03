@@ -13,7 +13,7 @@ set -euo pipefail
 # Git Bash 会把 '/SKILL.md' 当路径翻译成 'E:/Program Files/.../SKILL.md'，必须关掉。
 export MSYS_NO_PATHCONV=1
 
-# sparse 保留清单：交付物 + 文档 + 本脚本（否则脚本自己会被遮掉）
+# sparse 保留清单：交付物 + 文档 + 校验工具链 + 本脚本（否则脚本自己会被遮掉）
 PATTERNS=(
   '/SKILL.md'
   '/README.md'
@@ -21,6 +21,7 @@ PATTERNS=(
   '/.gitignore'
   '/references/'
   '/scripts/'
+  '/verification/'
 )
 
 die() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }

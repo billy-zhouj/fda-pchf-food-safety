@@ -11,15 +11,15 @@
 > 中文自译：TBHQ 规格属**半开放 IBR**——条文给出一个可判的下限数值（≥99.0%），测法引用 FCC 9th ed. (2014) pp. 1192-1194，并保留「或等效方法」。可引用「≥99.0%」这一条文数值。
 
 > "(b) The additive meets the specifications of the Food Chemicals Codex, 7th ed. (2010), pp. 993-995, which is incorporated by reference."
-> —— 〔§ 172.831(b)〕[pdf-page 127]
+> —— 〔§ 172.831(b)〕[pdf-page 126]
 > 中文自译：三氯蔗糖规格属**整体外转 IBR**——条文本体**不含任何 assay/杂质数值**，只可引「须符合 FCC 7th ed. (2010) pp. 993-995」。不得转述该文件内部数值。
 
 > "(1) Assay for neotame, not less than 97.0 percent and not more than 102.0 percent on a dry basis. (2) Free dipeptide acid (N-[N-(3,3-dimethylbutyl)-L-α-aspartyl]-L-phenylalanine), not more than 1.5 percent. (3) Other related substances, not more than 2.0 percent. (4) Lead, not more than 2.0 milligrams per kilogram. (5) Water, not more than 5.0 percent."
-> —— 〔§ 172.829(b)〕[pdf-page 124]
+> —— 〔§ 172.829(b)〕[pdf-page 125]
 > 中文自译：纽甜规格**直写数值**——assay 97.0–102.0%、游离二肽酸 ≤1.5%、其他相关物质 ≤2.0%、铅 ≤2.0 mg/kg、水 ≤5.0%，可直接核对与引用。同一 Subpart 内，直写与整体 IBR 两种形态并存。
 
 > "The analytical method for determining the potency of the additive entitled “Determination of Potency of LMP-102TM,” dated October 9, 2003, and printed by Intralytix, Inc., is incorporated by reference."
-> —— 〔§ 172.785(b)(1)〕[pdf-page 109]
+> —— 〔§ 172.785(b)(1)〕[pdf-page 108]
 > 中文自译：噬菌体制剂的效价测法 IBR 到厂商文件——**测法名称、日期、出具方、菌株编号**全在外部；只可照抄「方法名称 + 日期 + 出具方」，不转述其内部数值。
 
 > "(b) The food additive meets the following specifications: (1) As found in Food Chemicals Codex: (i) L-Alanine, pages 28 and 29."

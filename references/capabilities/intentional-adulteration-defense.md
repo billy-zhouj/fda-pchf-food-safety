@@ -18,24 +18,24 @@
 **② 三个定义决定整条判定链的走向（§121.3）**：
 
 > "Food defense means, for purposes of this part, the effort to protect food from intentional acts of adulteration where there is an intent to cause wide scale public health harm."
-> —— 〔§ 121.3〕[pdf-page 2]；**`intent to cause wide scale public health harm`** 是本 part 的构成要件，不是修辞。无此意图的掺假（如为牟利掺杂）不落入本 part
+> —— 〔§ 121.3〕[pdf-page 1]；**`intent to cause wide scale public health harm`** 是本 part 的构成要件，不是修辞。无此意图的掺假（如为牟利掺杂）不落入本 part
 
 > "Contaminant means, for purposes of this part, any biological, chemical, physical, or radiological agent that may be added to food to intentionally cause illness, injury, or death."
-> —— 〔§ 121.3〕[pdf-page 2]；**`radiological`** 明列在内，是本 part 特有的危害介质
+> —— 〔§ 121.3〕[pdf-page 1]；**`radiological`** 明列在内，是本 part 特有的危害介质
 
 > "Significant vulnerability means a vulnerability that, if exploited, could reasonably be expected to cause wide scale public health harm. A significant vulnerability is identified by a vulnerability assessment conducted by a qualified individual, that includes consideration of the following: (1) Potential public health impact (e.g., severity and scale) if a contaminant were added, (2) degree of physical access to the product, and (3) ability of an attacker to successfully contaminate the product. The assessment must consider the possibility of an inside attacker."
 > —— 〔§ 121.3〕[pdf-page 3]；三要素 + **内部人员是强制考量项**，不是加分项
 
 > "Actionable process step means a point, step, or procedure in a food process where a significant vulnerability exists and at which mitigation strategies can be applied and are essential to significantly minimize or prevent the significant vulnerability."
-> —— 〔§ 121.3〕[pdf-page 2]；三个条件同时成立才构成 APStep：**存在显著脆弱性 + 可施加缓解策略 + 该策略对最小化不可或缺**
+> —— 〔§ 121.3〕[pdf-page 1]；三个条件同时成立才构成 APStep：**存在显著脆弱性 + 可施加缓解策略 + 该策略对最小化不可或缺**
 
 **③ 豁免七项，其中两项带例外（§121.5）**：
 
 > "This part does not apply to the holding of food, except the holding of food in liquid storage tanks."
-> —— 〔§ 121.5(b)〕[pdf-page 5]；**holding 普遍豁免，液体储罐储存除外**——这是最常被答错的一条
+> —— 〔§ 121.5(b)〕[pdf-page 4]；**holding 普遍豁免，液体储罐储存除外**——这是最常被答错的一条
 
 > "This part does not apply to the packing, re-packing, labeling, or re-labeling of food where the container that directly contacts the food remains intact."
-> —— 〔§ 121.5(c)〕[pdf-page 5]；条件落在**直接接触食品的容器保持完整**，不在「是否贴标」这一动作本身
+> —— 〔§ 121.5(c)〕[pdf-page 4]；条件落在**直接接触食品的容器保持完整**，不在「是否贴标」这一动作本身
 
 **④ 食品防护计划的五要素是封闭清单（§121.126(b)）**：
 
@@ -60,7 +60,7 @@
 **⑧ 再分析：3 年是底线，四种触发是加速器（§121.157）**：
 
 > "You must conduct a reanalysis of the food defense plan, as a whole at least once every 3 years"
-> —— 〔§ 121.157(a)〕[pdf-page 8]
+> —— 〔§ 121.157(a)〕[pdf-page 7]
 
 > "You must complete such reanalysis ... (1) Before any change in activities (including any change in mitigation strategy) at the facility is operative; (2) When necessary within 90-calendar days after production; and (3) Within a reasonable timeframe, providing a written justification is prepared for a timeframe that exceeds 90 days after production of the applicable food first begins."
 > —— 〔§ 121.157(c)〕[pdf-page 8]；**变更生效前**是硬约束；90 天是**日历日**且适用于「生产后」情形，超期须书面理由
@@ -74,7 +74,7 @@
 > —— 〔§ 121.310〕[pdf-page 9]；签署义务只挂在**计划**上，不是所有记录
 
 > "Except for the food defense plan, offsite storage of records is permitted if such records can be retrieved and provided onsite within 24 hours of request for official review. The food defense plan must remain onsite."
-> —— 〔§ 121.315(c)〕[pdf-page 10]；**计划不得异地存放**（长期停产另有〔§ 121.315(d)〕的转移与 24 小时送回例外）
+> —— 〔§ 121.315(c)〕[pdf-page 9]；**计划不得异地存放**（长期停产另有〔§ 121.315(d)〕的转移与 24 小时送回例外）
 
 **⑩ 记录的三条配套规则（§121.301 / §121.320 / §121.325 / §121.330）**：
 
@@ -82,17 +82,17 @@
 > —— 〔§ 121.301〕[pdf-page 8]；**签署义务只挂在计划上**，监控/纠正/验证记录不需要 owner 签名
 
 > "All records required by this part must be made promptly available to a duly authorized representative of the Secretary of Health and Human Services for official review and copying upon oral or written request."
-> —— 〔§ 121.320〕[pdf-page 10]；**口头要求也成立**，且「迅速」不以 24 小时为限（24 小时是异地记录的调取时限，见〔§ 121.315(c)〕）
+> —— 〔§ 121.320〕[pdf-page 9]；**口头要求也成立**，且「迅速」不以 24 小时为限（24 小时是异地记录的调取时限，见〔§ 121.315(c)〕）
 
 > "Existing records (e.g., records that are kept to comply with other Federal, State, or local regulations, or for any other reason) do not need to be duplicated if they contain all of the required information and satisfy the requirements of this subpart."
-> —— 〔§ 121.330(a)〕[pdf-page 10]；**不必另建一套**，可在现有记录上补充〔§ 121.330(b)〕；但「不重复」不等于「不满足 Subpart D 的形式要件」（同步创建、不可擦除、签名/缩写等）
+> —— 〔§ 121.330(a)〕[pdf-page 9]；**不必另建一套**，可在现有记录上补充〔§ 121.330(b)〕；但「不重复」不等于「不满足 Subpart D 的形式要件」（同步创建、不可擦除、签名/缩写等）
 
 > 另：〔§ 121.325〕记录按 part 20 在其允许范围内受公开披露保护——这是**豁免披露**的边界，不是保密承诺。
 
 **⑩ 两个禁止行为钩子（§121.401）**：
 
 > "(a) The operation of a facility ... if the owner, operator, or agent in charge of such facility is required to comply with, and is not in compliance with, section 418 of the Federal Food, Drug, and Cosmetic Act or subparts C or D of this part is a prohibited act under section 301(uu) of the Federal Food, Drug, and Cosmetic Act. (b) The failure to comply with section 420 of the Federal Food, Drug, and Cosmetic Act or subparts C or D of this part is a prohibited act under section 301(ww) of the Federal Food, Drug, and Cosmetic Act."
-> —— 〔§ 121.401〕[pdf-page 11]；⚠ **原文如此**：(a) 引 §418/§301(uu)，(b) 引 §420/§301(ww)。本卡不对该交叉引用的立法意图作推断；在执法申辩场景引用前，须回 eCFR 与 FD&C Act 原文核对条款对应关系（见 B7）
+> —— 〔§ 121.401〕[pdf-page 10]；⚠ **原文如此**：(a) 引 §418/§301(uu)，(b) 引 §420/§301(ww)。本卡不对该交叉引用的立法意图作推断；在执法申辩场景引用前，须回 eCFR 与 FD&C Act 原文核对条款对应关系（见 B7）
 
 ---
 

@@ -415,7 +415,7 @@
 - **不可逐字引用区**：本件无表格、无 IBR 外部文件；唯一需谨慎处是 §121.401 的交叉引用形态（见纠偏⑥）。
 - **仍未收**：FDA Food Defense Plan Builder 工具、Mitigation Strategies 相关指南文件、CARVER + Shock 等方法学、DHS 风险评估内容、食品防护专项检查程序（CP）、21 CFR 1 subpart H（注册）与 FD&C Act §420/§301(ww) 正文、CPG 全套、Import Alert 全文、IOM Chapter 2/3/7/8/9/10、BAM 方法全文、part 110、part 1 subpart L。
 - **测试**：新增 8 条用例（4 `should_trigger` / 2 `edge_case` / 2 `should_not_trigger`），钉住液体储罐例外、三要素与内部人员、APStep≠CCP、计划须留现场与 24 小时、极小企业三要素口径、EMA 分流，以及两条负例（专项 CP 未收、Part 117 义务不得记为 121）。
-- **审计轨迹**：源件 `G://下载//21 CFR Part 121 (up to date as of 11-20-2026).pdf`；提取件 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/part121/part121.md`（232 行）；核验脚本口径见上条。
+- **审计轨迹**：源件 `G://下载//21 CFR Part 121 (up to date as of 11-20-2026).pdf`；提取件已收编为 `verification/extracted/paged/cfr-part121-2026.md`；核验 `python verification/check_all.py`（或单卡 `verification/checkcard.py`），口径见上条。
 
 ---
 
@@ -434,7 +434,7 @@
 - **不可逐字引用区**：本件无表格、无 IBR 外部文件。唯一需注意处：§1.500 的金额门槛是**通胀调整项**，卡片给的 $1M/$2.5M 是条文基数，不等于当年生效数。
 - **仍未收**：Import Alert 99-41 全文、FSVP Guidance for Industry、FSVP Implementation Work Instructions / Inspection Protocol guidance tabs、HFP Enforcement Bulletin #13/#6、RPM 4-1-8、21 CFR part 111 / 112 / 507 正文、DUNS 申请与 CBP entry 系统操作、SRA 国别清单内容。
 - **测试**：新增 9 条用例（5 `should_trigger` / 2 `edge_case` / 2 `should_not_trigger`），钉住 deemed compliance 的 §1.509 例外、juice/seafood 换轨、供应商自证无效、极小进口商双金额、五组年限不可互换，以及两条负例（检查员侧走 CAP-21、Part 117 Subpart G 走 CAP-07）。
-- **审计轨迹**：源件 `G://下载//21 CFR Part 1 Subpart L (up to date as of 11-20-2026).pdf`；提取件 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/fsvp/fsvp.md`（511 行）；核验口径同上。
+- **审计轨迹**：源件 `G://下载//21 CFR Part 1 Subpart L (up to date as of 11-20-2026).pdf`；提取件已收编为 `verification/extracted/paged/cfr-part1-subpartL-2026.md`（v4.26 用 `verification/pdfpage_clean.py` 以 pypdf 重制并清洗 eCFR 页眉页脚，页码统一为 0-based 物理页，卡内标注同步订正）；核验口径同上。
 
 ---
 
@@ -457,7 +457,7 @@
 - **不可逐字引用区**：两份 PDF 均含目录页（S 第 1 页、O 第 1 页）；S 另有 11 页多栏排版（1/4/7/8/9/11/12/13/15/21/22），O 有 4 页（1/3/7/10），跨栏处不可按视觉行序引。两份来源均无 IBR 外部文件。
 - **仍未收**：FDA 网站公布的 Food Traceability List 现行清单内容（清单本身不在法规正文里，只能引「须在清单上」的判定规则，不得编造清单条目）；FTL 增补/删除的 FR 公告；Subpart S/O 的 Small Entity Compliance Guide；CPGM 与 PAC `03040T` 的卫生运输取证问卷内容（检查员侧口径归 CAP-16）；21 CFR part 1 subparts A–K/M–R 其余各 subpart 正文。
 - **测试**：新增 18 条用例（10 `should_trigger` / 4 `edge_case` / 4 `should_not_trigger`），钉住 FTL 清单封闭性、18 款豁免数、KDE 条数不可混、赋号双向规则、180 天期限、运输商反向制度、non-covered vs small business、五项回拉、carrier 合同闸门、402(i) 的 `may render` 口径，以及四条负例（检查员侧走 CAP-16、召回走 CAP-08、FSVP 走 CAP-33、Subpart S 运输豁免不得推到 Subpart O）。
-- **审计轨迹**：源件如上；提取件 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/subpartS/subpartS.md`（591 行）与 `.../subpartO/subpartO.md`（244 行）；核验脚本 `checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对。
+- **审计轨迹**：源件如上；提取件已收编为 `verification/extracted/paged/cfr-part1-subpartS-2026.md` 与 `verification/extracted/paged/cfr-part1-subpartO-2026.md`；核验脚本 `verification/checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对。
 
 ---
 
@@ -472,11 +472,11 @@
 - **本件的方法层核心**：① 管辖看 §415 注册义务（境内外同口径，无需注册即整条不适用）；② 七项豁免逐条过，**holding 不含液体储罐**、**包装贴标须直接接触容器保持完整**、very small business（<$10,000,000，3 年滚动 + 通胀调整 + 未售市值）是**举证式豁免**、酒精豁免附 TTB 两条件 + 非酒精 ≤5%；③ 计划七项内容 + owner/operator/agent 在**初次与每次修改**时签名；④ 评估逐点评三要素（severity **× scale** / physical access / ability to contaminate）+ **强制考虑内部人员** + 逐点**双向**书面解释；⑤ APStep 三条件；⑥ 三件套写进计划、(a)(3)(ii) 其他验证活动须有**含频次**书面程序；⑦ 再分析 3 年底线 + 变更**生效前** / 生产后 90 日历日（超期书面理由）；⑧ 两套「2 年」对象不同、计划始终现场、part 11 豁免只覆盖为本 part 而建的记录、既有记录可复用且不必单一记录集。
 - **七类实质纠偏**：① **指南非约束 ≠ 规则非约束**——同一文件两句并列，把前者套到规则上等于否认整部 Part 121；② **Table 3 三档日期（2019-07-26 / 2020-07-27 / 2021-07-26）是 2017-08 历史快照**，延期史未收，不得当现行义务；③ **两份 SECG 不可互引**——本件是 2017-08 IA rule SECG（Docket FDA-2013-N-1425），CAP-14 的是 2016-10 cGMP SECG（Docket FDA-2011-N-0920）；④ **灵活性与举证责任成对出现**——FDA 不指定方法论、不指定监控频次，但逐点双向解释、策略充分性解释、含频次书面程序一个都不能省；⑤ **内部人员必须考虑**，写「不适用」直接不成立；⑥ **qualified individual 可非雇员**，四档培训职责不同；⑦ **页码基准不同**——本卡 `[pdf-page N]` 是 0-based 提取件标记（封面 0、目录 1–2、正文自 3 起），与法规卡页码不可直接对照。
 - **二十八类不可混引（v4.23 口径）**：在二十七类之外增加 FDA Part 121 IA rule SECG（指南层第 7 类）。层次仍为：法规正文（**十二套编号**〔§ 1 / 101 / 108 / 113 / 114 / 117 / 120 / 121 / 123 / 172.xxx〕+〔§ 1.13xx/1.14xx〕+〔§ 1.9xx〕）＞ FDA 指南（**7 类**，should 建议层）＞ CPGM / CP / IOM 检查程序（检查员视角、不创设企业义务）。**Part 1 三套 subpart（L / O / S）引用必须带 subpart 归属**，不得只说「part 1」。
-- **抽取与自检**：源件 `G://下载//Guidance-for-Industry--What-You-Need-to-Know-About-the-FDA-Regulation--Mitigation-Strategies-to-Protect-Food-Against-Intentional-Adulteration-(21-CFR-Part-121)---Small-Entity-Compliance-Guide-(PDF).pdf`（23 页）→ 提取件 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/part121-secg/part121-secg.md`（494 行）；卡片 **68 段引文块 68/68 逐字命中且页码一致**；术语 t357–t366 **10/10 命中**。核验口径同 v4.22（`norm()` 归一去 `<u>`/`**`/智能引号/连字符换行 + 折叠空白 + 全线小写）。
+- **抽取与自检**：源件 `G://下载//Guidance-for-Industry--What-You-Need-to-Know-About-the-FDA-Regulation--Mitigation-Strategies-to-Protect-Food-Against-Intentional-Adulteration-(21-CFR-Part-121)---Small-Entity-Compliance-Guide-(PDF).pdf`（23 页）→ 提取件已收编为 `verification/extracted/paged/secg-part121-ia-2020.md`；卡片 **68 段引文块 68/68 逐字命中且页码一致**；术语 t357–t366 **10/10 命中**。核验口径同 v4.22（`norm()` 归一去 `<u>`/`**`/智能引号/连字符换行 + 折叠空白 + 全线小写）。
 - **不可逐字引用区**：目录页（第 1–2 页）；表格页 6/7/8/9/13/14/20；多栏页 2/3/8/13/15/17/20/21。跨栏处不可按视觉行序引。**Table 6 中 supervisors 一行的第三个要点在提取件中为空**（疑似原 PDF 截断），本卡不补写，须回原 PDF 核对。
 - **仍未收**：Part 121 合规日期延期史与相关 FR 公告、Food Defense Plan Builder 操作、CARVER + Shock 等方法学、DHS 风险评估内容、食品防护专项检查程序（CP）与培训课程内容；21 CFR part 1 其余 subparts A–K/M–R 正文。
 - **测试**：新增 12 条用例（7 `should_trigger` / 3 `edge_case` / 2 `should_not_trigger`），钉住指南与规则的效力分层、两套 SECG 日期表不可互引、liquid storage tank 与 container intact 两个豁免例外、very small business 举证式豁免、三要素含 scale、内部人员强制项、方法论自由≠不用写解释、(a)(3)(ii) 含频次程序、两套 2 年、计划现场 24 小时、part 11 边界，以及负例（EMA 走 CAP-06、检查员侧走 CAP-16）。
-- **审计轨迹**：源件如上；核验脚本 `checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对（本卡页码为 0-based）。
+- **审计轨迹**：源件如上；核验脚本 `verification/checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对（本卡页码为 0-based）。
 
 ## v4.24 追加：第二十九/三十来源 FDA IA 两份指南草案（2019-03 / 2020-02，指南层第 8/9 类草案子类）
 
@@ -490,11 +490,11 @@
 - **CAP-38 操作层核心**：① 纠正措施两层目标（纠正已发生问题 + 必要时降低复发），**不承担** PCHF〔§ 117.150(a)(2)(iii)(iv)〕的全部受影响食品评估与拦截义务；② 验证四类活动，(a)(3) 须记录审查 + 其他活动、(a)(3)(ii) 其他验证须含频次书面程序，penetration audit 可同时满足 (a)(1)(a)(2)(a)(3)；③ 再分析是「1 个 3 年周期 + 4 类触发」，部分再分析**不重启** 3 年时钟，变更生效前 / 生产后 90 日历日、超期书面理由、「无需修订」也留痕；④ 六类必需记录 + 八项通用要求、同步创建、两套 2 年、FDP 现场其余异地 24 小时、既有记录复用；⑤ FDMSD 七大类 / 42 条策略**自愿使用**、KAT 类下无 points/steps/procedures；⑥ very small business <$10,000,000 的 3 年均值 + 未售食品市值（按食品价值非服务费、含 USDA 肉制品与出口、排除动物食品、$11,011,028 仅 2018 年示例值），small business <500 FTE 是另一套门槛。
 - **七类纠偏**：① **KATs 四类 ≠ FDMSD 七大类**，也 ≠ FSMA 七部基础规则；② **评分阈值不是法规数字**——法规只给三要素和内部人员，不给 26/13 分界线；③ **用 KATs 不另打三要素分**，Hybrid 不是两套结果取并集；④ **食品防御纠正 ≠ PCHF 纠正**，不得搬入产品评估与拦截义务；⑤ **部分再分析不重启 3 年时钟**，90 日历日超期须书面理由；⑥ **两套「2 年」+ 24 小时对象各不相同**，不可合并；⑦ **文件名年份错位**——`2016-436 IA Guidance Part 1 061418.pdf` 实为 2019-03 修订草案，`Draft_Guidance_Mitigation_Strategies...pdf` 实为 2020-02 补充草案，均须以封面为准。
 - **三十类不可混引（v4.24 口径）**：在二十八类之外增加两份 IA 指南草案（指南层第 8/9 类，草案子类）。层次为：法规正文（**十二套编号**〔§ 1 / 101 / 108 / 113 / 114 / 117 / 120 / 121 / 123 / 172.xxx〕+〔§ 1.13xx/1.14xx〕+〔§ 1.9xx〕）＞ FDA 最终指南（7 类，should 建议层）＞ FDA 草案指南（2 类，非实施层）＞ CPGM / CP / IOM 检查程序（检查员视角、不创设企业义务）。**Part 1 三套 subpart（L / O / S）引用必须带 subpart 归属**。
-- **抽取与自检**：源件 `G://下载//2016-436 IA Guidance Part 1 061418.pdf`（159 页）与 `G://下载//Draft_Guidance_Mitigation_Strategies_to_Protect_Food_Against_Intentional_Adulteration.pdf`（63 页），pypdf 7.1.0 逐页提取至 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/ia-2018-part1/`、`ia-2016-draft/`；两张卡各 **39 段引文 39/39 逐字命中且页码一致**（`checkcard.py`，`norm()` 归一去 `<u>`/`**`/智能引号/连字符换行 + 折叠空白 + 全线小写）；术语 t367–t376 **10/10 命中**。
+- **抽取与自检**：源件 `G://下载//2016-436 IA Guidance Part 1 061418.pdf`（159 页）与 `G://下载//Draft_Guidance_Mitigation_Strategies_to_Protect_Food_Against_Intentional_Adulteration.pdf`（63 页），pypdf 7.1.0 逐页提取，已收编为 `verification/extracted/paged/draft-ia-2018-part1.md` 与 `verification/extracted/paged/draft-ia-2016.md`；两张卡各 **39 段引文 39/39 逐字命中且页码一致**（`verification/checkcard.py`，`norm()` 归一去 `<u>`/`**`/智能引号/连字符换行 + 折叠空白 + 全线小写）；术语 t367–t376 **10/10 命中**。
 - **不可逐字引用区**：两册的评分表、工作表、场景表、监控记录表、FDMSD Table 1/2、业务规模计算表与流程图均为多栏错行或纯图形，只可转述；App.3 Table 3 公式行原文数字不一致（`($2,225,000)(6) = $13,530,000`），禁止逐字引用。
 - **仍未收**：Part 121 合规日期延期史与相关 FR 公告、Food Defense Plan Builder 操作、CARVER + Shock、DHS 风险评估内容、食品防护专项检查程序（CP）、FDA 认可的标准化课程目录、21 CFR part 1 其余 subparts A–K/M–R 正文。
 - **测试**：新增 10 条用例（5 `should_trigger` / 3 `edge_case` / 2 `should_not_trigger`），钉住草案层级、KATs 四类、评分阈值非法规、Hybrid 不取并集、纠正措施与 PCHF 分流、penetration audit 书面程序、部分再分析不重启时钟、两套 2 年、FDMSD 自愿使用与 $11,011,028 示例值，以及负例（EMA 走 CAP-06、检查员侧走 CAP-16）。
-- **审计轨迹**：源件如上；核验脚本 `checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对（两册页码均为各自 0-based 提取件标记，封面 0，互不可混）。
+- **审计轨迹**：源件如上；核验脚本 `verification/checkcard.py` 直接消费能力卡文件，把每个引文块与出处行的 `pdf-page N` 比对（两册页码均为各自 0-based 提取件标记，封面 0，互不可混）。
 
 ## v4.25 追加：第三十一来源 FDA FSVP 指南（2023-01，指南层第 10 类）
 
@@ -510,4 +510,18 @@
 - **不可逐字引用区**：Table 1（缩写）与 Table 2（简称）为多栏表（pdf-page 3–4），只可转述；正文各页页眉页脚不作引文；跨页句（如 D.2 的 `A hazard analysis must be written,` 在 p38 末尾、续句在 p39）须按页拆引，不得拼成一条引文。
 - **仍未收**：FSVP Implementation Work Instructions / Inspection Protocol guidance tabs、FSVP 模板与示例记录、ACE/CBP 与 DUNS 操作、Import Alert 99-41 全文、FSVP 执法自由裁量个案、Part 111 膳食补充剂 CGMP 实体要求。
 - **测试**：新增 10 条用例（5 `should_trigger` / 3 `edge_case` / 2 `should_not_trigger`），钉住二维粒度、QI 语言门槛、危害分析可依赖不可照抄、365 天与 Class 1、批准权不可外包、24h/72h 双时限、极小进口商年度动作、§1.513 仅限不再加工，以及负例（国内 GB 体系、检查员 483a 走 CAP-21）。
-- **审计轨迹**：源件 `G://下载//FDA-FSVP-Guidance-January2023-12162022-1300.pdf`（118 页），pypdf 逐页提取至 `E:/WeChatData/2026-11-04-09-51-05/.tmp-research/fsvp-guidance-2023/`；`checkcard.py` 51/51 命中；术语核验脚本 10/10。
+- **审计轨迹**：源件 `G://下载//FDA-FSVP-Guidance-January2023-12162022-1300.pdf`（118 页），pypdf 逐页提取，已收编为 `verification/extracted/paged/fsvp-guidance-2023.md`；`verification/checkcard.py` 51/51 命中；术语核验脚本 10/10。
+
+---
+
+## v4.26 追加：verification/ 引文回归层收编（结构层变更，不新增法源）
+
+> 本节是 v4.26 增量记录；上文各节的规模与来源类数口径均为**历史口径**，保留不改。本版**不新增能力卡、不新增来源类、不新增法规编号**——39 主卡 + 20 子卡 / 三十一类来源 / 十二套法规编号不变。
+
+- **改了什么**：把原先只存在于会话临时目录（`.tmp-research/`，不随仓库分发）的引文核验提取件与 `checkcard.py` 校验器**收编进包内 `verification/`**，使任何拿到本仓库的人都能一键复核全部卡内引文，不再依赖会话外文件。
+- **目录结构**：`verification/check_all.py`（全包回归，`python verification/check_all.py`，MANIFEST 登记 21 张卡→提取件映射）；`verification/checkcard.py`（单卡校验器）；`verification/page_fix.py`（按权威 actual 页码订正卡内标注）；`verification/pdfpage_clean.py`（pypdf 逐页提取 + eCFR 页眉页脚清洗）；`verification/extracted/paged/`（10 份带 `<!-- pdf-page N -->` 标记的提取件）；`verification/extracted/pageless/`（21 份无页标记的旧管线来源件）；用法与容错设计见 `verification/README.md`。
+- **页码口径统一**：全包 `[pdf-page N]` 统一为 **0-based 物理页**（封面 0）。本次据此订正 7 张卡共 **34 处**页码标注（CAP-33 fsvp-statutory 16 处、CAP-32 IA-defense 10 处、additives 4 卡共 7 处、labeling/warnings 1 处）——此前 CAP-33/32 按 PDF 页脚「page N of M」的 1-based 印刷页码标注，与其余卡片差 1。Subpart L 提取件另用 `pdfpage_clean.py` 以 pypdf 重制并清洗 eCFR running header/footer。
+- **校验器增强**：`norm()` 增加斜杠/`§`/括号旁空白、横线（`-{1,3}`→`-`）、Markdown 下划线强调归一；`load()` 兼容前置标记式（pypdf）与后置标记式（pdf2md-pro，首标记 N>0 时其之前正文归入第 N 页）两种提取件；页码**区间标注**（`[pdf-page 7–9]`）命中区间即通过；exact 失败后以**字母层硬匹配**（只留 `[a-z0-9]`）区分「源 PDF→Markdown 排版伪影」与「引文失真」，前者计数不判失败。
+- **sparse-checkout 放行**：`scripts/install-sparse.sh` 与根 README 的 sparse 清单追加 `/verification/`，工作树可见文件仍恰有 **1 个 SKILL.md**（books/ 源文本照旧遮挡）。
+- **回归结果**：`python verification/check_all.py` → **21 张卡全部命中、0 页码待订正、退出码 0**（16 张分页卡逐字+页码双校验，3 张综合卡多源并集逐字校验；5 处字母层命中为源排版伪影）。overview.md 各版「审计轨迹」中的提取件路径已同步改指 `verification/extracted/…`。
+- **仍未收（本版遗留细项）**：CAP-23/CAP-24 两张表格型卡的 `[pdf-page N]` 为散落标注（非 `> "引文"` 块），check_all 自动跳过其页码核对——已抽查页值域（3–337 / 18–153）落在同提取件范围内、无系统性偏移，逐处核对留作后续细项。

@@ -28,8 +28,9 @@ FDA 人类食品危害分析与基于风险的预防控制（PCHF / 21 CFR Part 
 ```
 <repo root>
 ├── SKILL.md                ┐
-├── references/             ├─ ① 交付物：可直接安装的技能包（62 个文件）
-├── test-prompts.json       ┘
+├── references/             ├─ ① 交付物：可直接安装的技能包
+├── test-prompts.json       │
+├── verification/           ┘   引文回归工具链 + 权威提取件（check_all.py 一键复核）
 │
 ├── source-*.md             ┐
 ├── books/  imported/       ├─ ② 权威仓库：来源正文、构建链、历史产物
@@ -60,7 +61,7 @@ FDA 人类食品危害分析与基于风险的预防控制（PCHF / 21 CFR Part 
 cd ~/.workbuddy/skills/fda-pchf-food-safety
 MSYS_NO_PATHCONV=1 git sparse-checkout init --no-cone
 MSYS_NO_PATHCONV=1 git sparse-checkout set \
-  '/SKILL.md' '/README.md' '/test-prompts.json' '/.gitignore' '/references/' '/scripts/'
+  '/SKILL.md' '/README.md' '/test-prompts.json' '/.gitignore' '/references/' '/scripts/' '/verification/'
 ```
 
 **一条命令版**（推荐，clone 后先跑它）：
@@ -126,3 +127,4 @@ git -c http.sslVerify=false      push  origin HEAD:main    # 写
 - 术语：`references/glossary.md`；速查：`references/cheatsheet.md`；规模与沿革：`references/overview.md`
 - 构建链决议：`.cangjie/README.md`、`_legacy/README.md`
 - 安装辅助脚本：`scripts/install-sparse.sh`
+- 引文回归：`verification/check_all.py`（一键复核全部已收来源卡）；单卡 `verification/checkcard.py <卡> <提取件>`；页码订正 `verification/page_fix.py`。权威提取件在 `verification/extracted/{paged,pageless}/`，详见 `verification/README.md`。

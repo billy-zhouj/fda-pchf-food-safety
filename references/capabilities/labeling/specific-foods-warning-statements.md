@@ -14,7 +14,7 @@
 > 中文自译：就 (g) 款而言，「果汁」指从一种或多种水果/蔬菜压榨或提取的水性液体、可食部分的果泥/菜泥，或此类液体/果泥的浓缩物。(g) 的适用对象由本款自定义，不借用 §101.30 的 beverage 口径，也不借用 Part 120 的 juice 定义来扩张。
 
 > "The label of: (i) Any juice that has not been processed in the manner described in paragraph (g)(7) of this section; or ... (ii) Any beverage containing juice where neither the juice ingredient nor the beverage has been processed in the manner described in paragraph (g)(7) of this section, shall bear the following warning statement:"
-> —— 〔§ 101.17(g)(2)〕[pdf-page 214]
+> —— 〔§ 101.17(g)(2)〕[pdf-page 213]
 > 中文自译：需带警示的有两类——(i) 未按 (g)(7) 工艺处理的**果汁本身**；(ii) 果汁配料与饮料**二者都未**按 (g)(7) 处理的**含果汁饮料**。触发判据是「是否经 (g)(7) 工艺处理」，不是「有没有写巴氏杀菌」、也不是「是不是 100% 果汁」。
 
 > "The warning statement required by this paragraph (g) shall not apply to juice that is not for distribution to retail consumers in the form shipped and that is for use solely in the manufacture of other foods or that is to be processed, labeled, or repacked at a site other than originally processed, provided that for juice that has not been processed in the manner described in paragraph (g)(7) of this section, the lack of such processing is disclosed in documents accompanying the juice, in accordance with the practice of the trade."

@@ -32,7 +32,7 @@
 > 中文自译：盐渍程序须使成品可食部的水相盐（NaCl）含量 ≥3.5%，亚硝酸盐含量 100–200 ppm，两者**均在 lo（腰）部肌肉测定**——取样部位本身是法规要件。
 
 > "The quantity of any substance employed to effect such modification shall not exceed the amount reasonably required to accomplish the intended physical or technical effect, nor exceed any limitation prescribed."
-> —— 〔§ 172.892〕[pdf-page 173]
+> —— 〔§ 172.892〕[pdf-page 172]
 > 中文自译：用于实现该改性的任何物质，用量既不得超过实现预期物理或技术效果所合理需要的量，也不得超过任何规定限值——**双重兜底**取严格者。
 
 **本卡反直觉口径清单（V01，法规正文层校准，非聪明人常识）**

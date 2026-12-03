@@ -15,7 +15,7 @@
 > "Synthetic flavoring substances and adjuvants may be safely used in food in accordance with the following conditions."
 > "(a) They are used in the minimum quantity required to produce their intended effect, and otherwise in accordance with all the principles of good manufacturing practice."
 > "(b) They consist of one or more of the following, used alone or in combination with flavoring substances and adjuvants generally recognized as safe in food, prior-sanctioned for such use, or regulated by an appropriate section in this part."
-> —— 〔§ 172.515(a)(b)〕[pdf-page 55]
+> —— 〔§ 172.515(a)(b)〕[pdf-page 57]
 > 中文自译：合成香料与助剂条首同样只给通用条件——按最小需要量、符合 GMP；名录为纯物质名清单，**不含用量限制列**。
 
 > "The food additive consists of one or more of the following individual amino acids in the free, hydrated, or anhydrous form, or as the hydrochloride, sodium, or potassium salts:"
@@ -29,7 +29,7 @@
 
 > "The quantity of any substance employed to effect such modification shall not exceed the amount reasonably required to accomplish the intended physical or technical effect, nor exceed any limitation prescribed."
 > "the label of the food additive container shall bear the name of the additive “food starch-modified” in addition to other information required by the Act."
-> —— 〔§ 172.892〕[pdf-page 173]
+> —— 〔§ 172.892〕[pdf-page 172]
 > 中文自译：改性淀粉（品质功能类）双重兜底——用量既不得超合理需要量、也不得超任何规定限值；容器标签须逐字标示**法定品名** `food starch-modified`。
 
 > "Arnica flowers Arnica montana L., A. fulgens Pursh, A. sororia Greene, or Do."

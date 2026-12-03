@@ -16,7 +16,7 @@
 > —— 〔§ 1.500〕[pdf-page 2]；**进口商是美国主体**，不是境外出口商。无美国货主时才轮到美国代理，且须有**签署的同意书**
 
 > "Foreign supplier means, for an article of food, the establishment that manufactures/processes the food, raises the animal, or grows the food that is exported to the United States without further manufacturing/processing by another establishment, except for further manufacturing/processing that consists solely of the addition of labeling or any similar activity of a de minimis nature."
-> —— 〔§ 1.500〕[pdf-page 2]；**只加贴标签不算「进一步加工」**，故该实体仍是 foreign supplier
+> —— 〔§ 1.500〕[pdf-page 1]；**只加贴标签不算「进一步加工」**，故该实体仍是 foreign supplier
 
 > "Very small importer means: (1) With respect to the importation of human food, an importer (including any subsidiaries and affiliates) averaging less than $1 million per year, adjusted for inflation, during the 3-year period preceding the applicable calendar year, in sales of human food combined with the U.S. market value of human food imported, manufactured, processed, packed, or held without sale"
 > —— 〔§ 1.500〕[pdf-page 3–4]；人类食品 **<100 万美元/年**，动物食品另有 **<250 万美元/年** 一款；两者都**含子公司与关联企业**，且把「未销售部分的美国市场价值」计入
@@ -24,10 +24,10 @@
 **② 适用范围与七项豁免（§1.501）**：
 
 > "(b) Exemptions for juice and seafood — (1) ... This subpart does not apply with respect to juice, fish, and fishery products that are imported from a foreign supplier that is required to comply with, and is in compliance with, the requirements in part 120 or part 123 of this chapter. If you import juice or fish and fishery products that are subject to part 120 or part 123, respectively, you must comply with the requirements applicable to importers of those products under § 120.14 or § 123.12 of this chapter, respectively."
-> —— 〔§ 1.501(b)(1)〕[pdf-page 5]；**豁免是对价式的**：不是「不用管」，而是义务**换轨**到〔§ 120.14〕或〔§ 123.12〕的进口商要求。且前提是境外供应商「须遵守且正在遵守」part 120/123
+> —— 〔§ 1.501(b)(1)〕[pdf-page 4]；**豁免是对价式的**：不是「不用管」，而是义务**换轨**到〔§ 120.14〕或〔§ 123.12〕的进口商要求。且前提是境外供应商「须遵守且正在遵守」part 120/123
 
 > "(f) Inapplicability to food that is transshipped or imported for processing and export. This subpart does not apply to food: (1) That is transshipped through the United States to another country and is not sold or distributed to the public in the United States; or (2) That is imported for processing and future export and that is not sold or distributed to the public in the United States."
-> —— 〔§ 1.501(f)〕[pdf-page 6]；**「不进入美国市场」是共同条件**，转运与加工后出口两种情形都以此划线
+> —— 〔§ 1.501(f)〕[pdf-page 5]；**「不进入美国市场」是共同条件**，转运与加工后出口两种情形都以此划线
 
 **③ FSVP 义务本体：同一保护水平标准（§1.502(a)）**：
 
@@ -45,7 +45,7 @@
 > —— 〔§ 1.504(a)〕[pdf-page 7]；`written regardless of its outcome` 与 CAP-01 的「No 也要举证」同源
 
 > "your hazard analysis must include an evaluation of the hazards identified in paragraph (b) of this section to assess the probability that the hazard will occur in the absence of controls and the severity of the illness or injury if the hazard were to occur."
-> —— 〔§ 1.504(c)(1)〕[pdf-page 8]；概率按**「不存在控制时」**评估——与§117.130(c)(1)(i) 的反事实基准同一口径
+> —— 〔§ 1.504(c)(1)〕[pdf-page 7]；概率按**「不存在控制时」**评估——与§117.130(c)(1)(i) 的反事实基准同一口径
 
 > "you must determine whether there are any other types of hazards requiring a control in such food."
 > —— 〔§ 1.504(e)〕[pdf-page 8]（前句为：`you are not required to determine whether there are any biological hazards requiring a control in such food`）；**covered produce 的生物危害可免判，其余危害仍须判**
@@ -53,18 +53,18 @@
 **⑥ 严重危害触发「初次进口前 + 至少每年」现场审核（§1.506(d)(2)）**：
 
 > "When a hazard in a food will be controlled by the foreign supplier and is one for which there is a reasonable probability that exposure to the hazard will result in serious adverse health consequences or death to humans or animals, you must conduct or obtain documentation of an onsite audit of the foreign supplier before initially importing the food and at least annually thereafter, unless you make an adequate written determination that, instead of such initial and annual onsite auditing, other supplier verification activities ... and/or less frequent onsite auditing are appropriate"
-> —— 〔§ 1.506(d)(2)〕[pdf-page 11]；两项要件同时成立才触发：**危害由境外供应商控制** + **暴露后可能造成严重健康后果或死亡**。要绕开必须做出**书面判定**
+> —— 〔§ 1.506(d)(2)〕[pdf-page 10]；两项要件同时成立才触发：**危害由境外供应商控制** + **暴露后可能造成严重健康后果或死亡**。要绕开必须做出**书面判定**
 
 > "You may not rely on the foreign supplier itself or employees of the foreign supplier to perform supplier verification activities, except with respect to sampling and testing of food"
-> —— 〔§ 1.506(e)(2)(ii)〕[pdf-page 13]；**供应商自证无效**，唯一例外是抽样检测。要求供应商「自己出一份审核报告」不构成验证活动
+> —— 〔§ 1.506(e)(2)(ii)〕[pdf-page 12]；**供应商自证无效**，唯一例外是抽样检测。要求供应商「自己出一份审核报告」不构成验证活动
 
 > "If the onsite audit is conducted solely to meet the requirements of paragraph (e) of this section by an audit agent of a certification body that is accredited in accordance with subpart M of this part, the audit is not subject to the requirements in that subpart."
-> —— 〔§ 1.506(e)(1)(i)(C)〕[pdf-page 12]；**为满足本 subpart 而做的认证机构审核，反过来不受 subpart M 的审核员监管约束**
+> —— 〔§ 1.506(e)(1)(i)(C)〕[pdf-page 11]；**为满足本 subpart 而做的认证机构审核，反过来不受 subpart M 的审核员监管约束**
 
 **⑦ 五种免评估/免验证情形与书面保证三要素（§1.507）**：
 
 > "You are not required to conduct an evaluation of a food and foreign supplier under § 1.505 or supplier verification activities under § 1.506 when you identify a hazard requiring a control (identified hazard) in a food and any of the following circumstances apply"
-> —— 〔§ 1.507(a)〕[pdf-page 14]；五种情形 (a)(1)–(5)：① 该食品**不经控制不能食用**（如可可豆、咖啡豆）；② 依赖受 Part 117/507 Subpart C 约束的**客户**控制（须披露 + 年度书面保证）；③ 依赖**不受** Subpart C 约束的客户（须披露 + 年度书面保证）；④ 依赖客户的下游实体控制（须披露 + 年度保证 + 传递条款）；⑤ 自有**后续分销环节控制系统**并记录其实施
+> —— 〔§ 1.507(a)〕[pdf-page 13]；五种情形 (a)(1)–(5)：① 该食品**不经控制不能食用**（如可可豆、咖啡豆）；② 依赖受 Part 117/507 Subpart C 约束的**客户**控制（须披露 + 年度书面保证）；③ 依赖**不受** Subpart C 约束的客户（须披露 + 年度书面保证）；④ 依赖客户的下游实体控制（须披露 + 年度保证 + 传递条款）；⑤ 自有**后续分销环节控制系统**并记录其实施
 
 > "Any written assurances required under this section must contain the following: (1) Effective date; (2) Printed names and signatures of authorized officials; and (3) The assurance specified in the applicable paragraph."
 > —— 〔§ 1.507(b)〕[pdf-page 14]；**三要素缺一即不成立**。与 CAP-07 的书面保证要件同源，但此处的条款出处是〔§ 1.507(b)〕而非〔§ 117.335〕
@@ -75,26 +75,26 @@
 **⑧ 入境标识：每一 entry line（§1.509）**：
 
 > "You must ensure that, for each line entry of food product offered for importation into the United States, your name, electronic mail address, and unique facility identifier recognized as acceptable by FDA, identifying you as the importer of the food, are provided electronically when filing entry with U.S. Customs and Border Protection."
-> —— 〔§ 1.509(a)〕[pdf-page 16]；**`each line entry`**——不是每票、不是每年，是**每一条报关行**
+> —— 〔§ 1.509(a)〕[pdf-page 15]；**`each line entry`**——不是每票、不是每年，是**每一条报关行**
 
 **⑨ 记录：签日期、2 年、24 小时、part 11 豁免、英文翻译（§1.510）**：
 
 > "You must sign and date records concerning your FSVP upon initial completion and upon any modification of the FSVP."
-> —— 〔§ 1.510(a)(2)〕[pdf-page 16]
+> —— 〔§ 1.510(a)(2)〕[pdf-page 15]
 
 > "Offsite storage of records, including records maintained by other entities in accordance with § 1.504, § 1.505, or § 1.506, is permitted if such records can be retrieved and provided onsite within 24 hours of request for official review. Electronic records are considered to be onsite if they are accessible from an onsite location."
-> —— 〔§ 1.510(b)(2)〕[pdf-page 16]；与 Part 121 不同，**FSVP 没有「必须留现场」的文件**，全部可异地 + 24 小时
+> —— 〔§ 1.510(b)(2)〕[pdf-page 15]；与 Part 121 不同，**FSVP 没有「必须留现场」的文件**，全部可异地 + 24 小时
 
 > "you must retain records referenced in this subpart until at least 2 years after you created or obtained the records."
-> —— 〔§ 1.510(c)(1)〕[pdf-page 16]；另有（c)(2) **程序类记录在停用后再存 2 年**
+> —— 〔§ 1.510(c)(1)〕[pdf-page 15]；另有（c)(2) **程序类记录在停用后再存 2 年**
 
 > "Records that are established or maintained to satisfy the requirements of this subpart and that meet the definition of electronic records in § 11.3(b)(6) of this chapter are exempt from the requirements of part 11 of this chapter. Records that satisfy the requirements of this subpart, but that also are required under other applicable statutory provisions or regulations, remain subject to part 11."
-> —— 〔§ 1.510(d)〕[pdf-page 16]；与 CAP-32 的〔§ 121.305(g)〕同构：**豁免只覆盖为本 subpart 而建的记录**
+> —— 〔§ 1.510(d)〕[pdf-page 15]；与 CAP-32 的〔§ 121.305(g)〕同构：**豁免只覆盖为本 subpart 而建的记录**
 
 **⑩ 极小进口商与「等效国家」两套简化路径（§1.512 / §1.513）**：
 
 > "If you are a very small importer, for each food you import, you must obtain written assurance, before importing the food and at least every 2 years thereafter, that your foreign supplier is producing the food in compliance with processes and procedures that provide at least the same level of public health protection as those required under section 418 or 419"
-> —— 〔§ 1.512(b)(3)(i)〕[pdf-page 21]；**每 2 年**一次的书面保证，即可替代〔§ 1.504〕–〔§ 1.508〕与〔§ 1.510〕[pdf-page 21 的 (b)(2)]
+> —— 〔§ 1.512(b)(3)(i)〕[pdf-page 20]；**每 2 年**一次的书面保证，即可替代〔§ 1.504〕–〔§ 1.508〕与〔§ 1.510〕[pdf-page 21 的 (b)(2)]
 
 > "you must document that the foreign supplier is in, and under the regulatory oversight of, a country whose food safety system FDA has officially recognized as comparable or determined to be equivalent to that of the United States, and that the food is within the scope of that official recognition or equivalency determination."
 > —— 〔§ 1.513(b)(1)〕[pdf-page 24]；等效国家路径免〔§ 1.504〕–〔§ 1.508〕，仍须〔§ 1.503〕〔§ 1.509〕〔§ 1.510〕，且**只适用于不再进一步加工的食品**
@@ -102,10 +102,10 @@
 **⑪ 后果：两条执法钩子（§1.514）**：
 
 > "An article of food is subject to refusal of admission under section 801(a)(3) of the Federal Food, Drug, and Cosmetic Act if it appears that the importer of that food fails to comply with this subpart with respect to that food."
-> —— 〔§ 1.514(a)〕[pdf-page 25]
+> —— 〔§ 1.514(a)〕[pdf-page 24]
 
 > "The importation or offering for importation into the United States of an article of food without the importer having an FSVP that meets the requirements of section 805 of the Federal Food, Drug, and Cosmetic Act, including the requirements of this subpart, is prohibited under section 301(zz) of the Federal Food, Drug, and Cosmetic Act."
-> —— 〔§ 1.514(b)〕[pdf-page 25]；**拒绝入境（§801(a)(3)）**与**禁止行为（§301(zz)）**是两个独立后果，不可只提一个
+> —— 〔§ 1.514(b)〕[pdf-page 24]；**拒绝入境（§801(a)(3)）**与**禁止行为（§301(zz)）**是两个独立后果，不可只提一个
 
 ---
 
