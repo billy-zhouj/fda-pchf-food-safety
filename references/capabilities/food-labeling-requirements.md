@@ -31,21 +31,57 @@
 
 ## 硬数字速查
 
-> 全部为 Part 101 **法规正文层**判据，`[pdf-page N]` 为 PDF 印刷页码。**数字相同不等于同一件事**，各款阈值不可互算。§101.12 Table 1/2 的 RACC 数值本包不可逐字引用，只可引「产品类别 → RACC → label statement」对应关系并回原表核对。
+> 全部为 Part 101 **法规正文层**判据，`[pdf-page N]` 为**提取件 0-based 物理页序**（封面 0，v4.26 起全包统一口径；此前按 PDF 页脚印刷页码标注的个别值已订正）。**数字相同不等于同一件事**，各款阈值不可互算。§101.12 Table 1/2 的 RACC 数值本包不可逐字引用，只可引「产品类别 → RACC → label statement」对应关系并回原表核对。
 
 | 数字 | 含义 | 出处 | 所属单元 |
 |---|---|---|---|
 | **40 percent** | 圆柱或近圆柱容器的 PDP 面积＝高 × 周长的 40%；强制须出现在 PDP 的信息须落在这 40% 内 | 〔§ 101.1(b)/(c)〕[pdf-page 3] | V01 |
-| **10 ppm (mg/kg)** | 亚硫酸盐「可检出量」阈值：成品中 ≥10 ppm 即不得按 incidental additive 免于配料表申报 | 〔§ 101.100(a)(4)〕[pdf-page 337] | V05 |
+| **10 ppm (mg/kg)** | 亚硫酸盐「可检出量」阈值：成品中 ≥10 ppm 即不得按 incidental additive 免于配料表申报 | 〔§ 101.100(a)(4)〕[pdf-page 336] | V05 |
 | **below 20 ppm** | 「gluten-free」声明的不可避免麸质上限；不是「无添加」营销词 | 〔§ 101.91(a)(3)〕[pdf-page 331] | V03 |
 | **5 calories / RACC** | 「free」类营养素含量声称的基准门槛之一（水、茶、咖啡等 <5 calories per RACC and per labeled serving） | 〔§ 101.60 / § 101.65〕 | V03 |
 | **50 percent / RACC** | 相对声称（`more` / `light` 等）与「unit 重量 ≤50% RACC 时按 1 或 2 个单元」的分档判据 | 〔§ 101.9(b) / § 101.54 / § 101.56〕 | V02 / V03 |
-| **120 °F** | 自加压容器警示的逐字措辞 `Do not store at temperature above 120 °F` | 〔§ 101.17(a)(1)〕[pdf-page 212] | V04 |
+| **120 °F** | 自加压容器警示的逐字措辞 `Do not store at temperature above 120 °F` | 〔§ 101.17(a)(1)〕[pdf-page 211] | V04 |
 | **400 Calories / day** | 极低热量蛋白膳食警示的适用门槛 `below 400 Calories per day` | 〔§ 101.17(d)〕 | V04 |
-| **25 grams of soy protein a day** | 大豆蛋白与 CHD 已授权健康声称的模型措辞定量条件 | 〔§ 101.82(e)〕[pdf-page 325] | V03 |
+| **25 grams of soy protein a day** | 大豆蛋白与 CHD 已授权健康声称的模型措辞定量条件 | 〔§ 101.82(e)〕[pdf-page 326] | V03 |
 | **1.3 g vegetable oil sterol esters** | 植物甾醇/甾烷醇酯与 CHD 声称模型措辞的每日两餐总量 | 〔§ 101.83〕[pdf-page 330] | V03 |
 | **less than 1 percent juice** | 果汁含量 <1% 时百分比声明的法定措辞 | 〔§ 101.30(b)〕[pdf-page 225] | V04 |
-| **20 most frequently consumed** | 生鲜果蔬鱼**自愿**营养标签的 20 种清单条目数 | 〔§ 101.44〕[pdf-page 245] | V02 |
+| **20 most frequently consumed** | 生鲜果蔬鱼**自愿**营养标签的 20 种清单条目数 | 〔§ 101.44〕[pdf-page 244] | V02 |
+
+> 以上各行的条文依据（逐字取自 verification/extracted/paged/ 提取件，0-based 物理页）：
+>
+> **40 percent** — 21 CFR § 101.1(b)：
+> "in the case of a cylindrical or nearly cylindrical container, 40 percent of the product of the height of the container times the circumference"
+>
+> **10 ppm (mg/kg)** — 21 CFR § 101.100(a)(4)：
+> "a detectable amount of sulfiting agent is 10 parts per million (ppm or mg/kg) or more of the sulfite in the finished food"
+>
+> **below 20 ppm** — 21 CFR § 101.91(a)(3)：
+> "any unavoidable presence of gluten in the food bearing the claim in its labeling is below 20 ppm gluten (i.e., below 20 mg gluten per kg of food)"
+>
+> **5 calories / RACC** — 21 CFR § 101.60(b)(1)(i)：
+> "the food contains less than 5 calories per reference amount customarily consumed and per labeled serving"
+>
+> **50 percent / RACC** — 21 CFR § 101.9(b)（§ 101.54 / § 101.56 为相对声称分档，另见）：
+> "if a unit weighs 50 percent or less of the reference amount, the serving size shall be the number of whole units that most closely approximates the reference amount for the product category"
+>
+> **120 °F** — 21 CFR § 101.17(a)(1)：
+> "do not store at temperature above 120 °F"
+>
+> **400 Calories / day** — 21 CFR § 101.17(d)：
+> "very low calorie protein diets (below 400 Calories per day) may cause serious illness or death"
+>
+> **25 grams of soy protein a day** — 21 CFR § 101.82(e)：
+> "25 grams of soy protein a day, as part of a diet low in saturated fat and cholesterol, may reduce the risk of heart disease"
+>
+> **1.3 g vegetable oil sterol esters** — 21 CFR § 101.83(e)：
+> "diets low in saturated fat and cholesterol that include two servings of foods that provide a daily total of at least 1.3 g of vegetable oil sterol esters in two meals may reduce the risk of heart disease"
+>
+> **less than 1 percent juice** — 21 CFR § 101.30(b)：
+> "if the beverage contains less than 1 percent juice, the total percentage juice shall be declared as"
+>
+> **20 most frequently consumed** — 21 CFR § 101.44：
+> "what are the 20 most frequently consumed raw fruits, vegetables, and fish in the United States"
+
 
 **数字陷阱**：20 ppm（gluten-free，§101.91）与 10 ppm（亚硫酸盐可检出，§101.100(a)(4)）是不同条款、不同对象、不同法律后果，混算即整条判定错；40%（PDP 面积公式，§101.1）与 50%（份量/声称分档，§101.9(b)/§101.54）也不相干；〔§ 101.17(g)〕警示**没有**数值阈值，其判据是「是否经 (g)(7) 所述工艺处理」这一**工艺状态**，不是某个 ppm 或 log 数。
 

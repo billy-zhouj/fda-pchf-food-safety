@@ -35,6 +35,9 @@ MANIFEST = [
     (C + '/sanitary-transportation.md',            P + '/cfr-part1-subpartO-2026.md',     'paged'),
     (C + '/fsvp-statutory-requirements.md',        P + '/cfr-part1-subpartL-2026.md',     'paged'),
     (C + '/fsvp-guidance-2023.md',                 P + '/fsvp-guidance-2023.md',          'paged'),
+    # CAP-30 / CAP-31：入口卡「硬数字速查」表 + 表后引文块（22 段，含 2 段非逐字引用行不设引文块）
+    (C + '/food-labeling-requirements.md',         P + '/cfr-part101-2026.md',            'paged'),
+    (C + '/direct-food-additives.md',              P + '/cfr-part172-2026.md',            'paged'),
     (C + '/labeling/labeling-architecture.md',             P + '/cfr-part101-2026.md',    'paged'),
     (C + '/labeling/claims-authorization-gates.md',        P + '/cfr-part101-2026.md',    'paged'),
     (C + '/labeling/nutrition-labeling-serving-size.md',   P + '/cfr-part101-2026.md',    'paged'),

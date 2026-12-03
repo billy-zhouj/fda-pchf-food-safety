@@ -33,7 +33,7 @@
 
 ## 硬数字速查
 
-> 注：全部为 Part 172 **法规正文层**判据，`[pdf-page N]` 为 PDF 印刷页码。**数字相同不等于同一件事**，各款阈值不可互算。16 张重建表格的数值本包**不可逐字引用**，只可引「食品 → 限量 → 功能」判读关系并回原 PDF 核对。
+> 注：全部为 Part 172 **法规正文层**判据，`[pdf-page N]` 为**提取件 0-based 物理页序**（封面 0，v4.26 起全包统一口径）。**数字相同不等于同一件事**，各款阈值不可互算。16 张重建表格的数值本包**不可逐字引用**，只可引「食品 → 限量 → 功能」判读关系并回原 PDF 核对。
 
 | 数字 | 含义 | 出处 | 所属单元 |
 |---|---|---|---|
@@ -49,7 +49,46 @@
 | **1.9 mg / 51 RE / 12 IU / 8 µg** | Olestra 每克须补 α-生育酚当量 / 视黄醇当量 / 维 D / 维 K1 | 〔§ 172.867(d)〕[pdf-page 153] | V03 |
 | **0.2 % / 0.02 %** | 甘氨酸作掩蔽剂（成品） / 作单双甘酯稳定剂的上限 | 〔§ 172.812(b)〕[pdf-page 118] | V04 |
 | **20 ppm（以 Sn 计）** | 氯化亚锡用于玻璃罐装芦笋护色的上限 | 〔§ 172.180〕[pdf-page 19] | V01 |
-| **43 / 154（27%）** | 把纯度规格整体 IBR 到外部文件的条款数与占比（比例最高的一类外部依赖） | 全篇统计 | V05 |
+| **39 / 154（25.3%）** | 条文正文出现 `incorporated by reference`（规格整体外转）的条款数与占比；口径＝按 `###§172.x` 分节逐节子串统计，v4.26 实测；`incorporated by reference` 全篇出现 **79 次**（同一条款常重复 2 次：正文 + FR 批准声明） | 全篇统计（`verification/extracted/paged/cfr-part172-2026.md`，`python -c` 分节统计可复算） | V05 |
+
+> 以上各行的条文依据（逐字取自 verification/extracted/paged/ 提取件，0-based 物理页）：
+>
+> **75 ppm（以 Br 计）** — 21 CFR § 172.730(a)(1)：
+> "the amount of the additive present in the malt from the treatment does not exceed 75 parts per million of bromate (calculated as Br)"
+>
+> **25 ppm（以 Br 计）** — 21 CFR § 172.730(a)(2)：
+> "the total residue of inorganic bromides in fermented malt beverages … does not exceed 25 parts per million"
+>
+> **3.5 %（NaCl）** — 21 CFR § 172.177(b)：
+> "the water phase portion of the edible portion of the finished smoked product has a salt (NaCl) content of not less than 3.5 percent, as measured in the loin muscle"
+>
+> **100–200 ppm** — 21 CFR § 172.177(b)：
+> "the sodium nitrite content of the edible portion of the finished smoked product is not less than 100 parts per million and not greater than 200 parts per million, as measured in the loin muscle"
+>
+> **160 °F / 30 min** — 21 CFR § 172.177(c)：
+> "smoked chub shall be heated by a controlled heat process which provides a monitoring system positioned in as many strategic locations in the smokehouse as necessary to assure a continuous temperature throughout each fish of at least 160 °F for a minimum of 30 minutes"
+>
+> **50 °F / 3 h + 38 °F / 12 h** — 21 CFR § 172.177(d)：
+> "the finished product shall be cooled to a temperature of 50 °F or below within 3 hours after smoking … further cooled to a temperature of 38 °F or below within 12 hours after smoking"
+>
+> **1 mL / 500 cm²** — 21 CFR § 172.785(c)：
+> "current good manufacturing practice is consistent with direct spray application of the additive at a rate of approximately 1 mL of the additive per 500 cm2 product surface area"
+>
+> **0.5 %（w/w）** — 21 CFR § 172.804(c)(2)：
+> "when aspartame is used in baked goods and baking mixes, the amount of the additive is not to exceed 0.5 percent by weight of ready-to-bake products or of finished formulations prior to baking"
+>
+> **3.5 %（片重）** — 21 CFR § 172.804(c)(1)：
+> "L-leucine may be used as a lubricant in the manufacture of such tablets at a level not to exceed 3.5 percent of the weight of the tablet"
+>
+> **1.9 mg / 51 RE / 12 IU / 8 µg** — 21 CFR § 172.867(d)：
+> "the following vitamins shall be added to foods containing olestra: 1.9 milligrams alpha-tocopherol equivalents per gram olestra … 51 retinol equivalents per gram olestra (as retinyl acetate or retinyl palmitate) … 12 IU vitamin D per gram olestra … 8 µg vitamin K1 per gram olestra"
+>
+> **0.2 % / 0.02 %** — 21 CFR § 172.812(b)：
+> "as a masking agent for the bitter aftertaste of saccharin … not to exceed 0.2 percent in the manufactured beverages and beverage bases … not to exceed 0.02 percent of the glycerolysis of edible fats or oils"
+>
+> **20 ppm（以 Sn 计）** — 21 CFR § 172.180：
+> "the food additive stannous chloride may be safely used for color retention in asparagus packed in glass, with lids lined with an inert material, in an amount not to exceed 20 parts per million calculated as tin (Sn)"
+
 
 **数字陷阱**：`75 ppm`（麦芽溴酸盐）与 `25 ppm`（成品溴化物）是同一物质的不同载体、不同计量对象，混算即整条判定错；`20 ppm` 出现在氯化亚锡（以 Sn 计）与 BHA 干混料冲调后（§172.110(c)(3)）两处，基准完全不同；亚硝酸盐 `100–200 ppm` 是**区间**（有下限也有上限），与只给上限的条款方向不同；Olestra 的四组补偿量单位各异（mg/RE/IU/µg），不可互算。
 
@@ -83,5 +122,5 @@
 - **不可逐字引用区**：① **16 张重建表格的数值**（PDF 文本层原为流式列值，按词级坐标启发式重建，跨页续表与 `Do.` 行有归属歧义）；② **§172.510（366 行）/§172.515（834 行）名录内部行**（约 30 页、上千条物质名，只可引「在/不在清单」并注明须回原文核对拼写与收录状态）；③ **全部 IBR 引用的外部规格文件内容**（FCC 页码、厂商方法、ATCC 菌株资料）。任何数值一律回原 PDF / 原文件核对。
 - **转引未收**：见上节「本包未收」清单；涉及这些法源一律标「转引未收」，不得据本 part 反推其内容。
 - **监管者视角与合规成本**：全篇写「能用什么、用多少、须符合什么规格」，默认企业有法规事务、分析检测与配方开发能力；对小微企业的低成本路径、替代工艺与经济性不做处理。它不处理「添加剂合规但产品被污染」或「添加剂超限但产品仍安全」的风险分配——后者要靠过程控制与 402 掺假条款另行解决。
-- **最强反对意见必须保留**：Part 172 是约 150 种物质的逐条许可清单，**近三成条款把纯度规格外转**到 FCC/厂商方法（本包只能给「去哪查」而非「是什么」）。若不做严格的效力层与接口标注，把 Part 172 并入以危害分析为核心的技能包，会诱导使用者把「添加剂被许可」误当「产品安全合规」——**这是本卡与 5 张子卡 B 段共同的红线**。同时须保留另一侧反对意见：许可清单式的逐物质管理本身可能滞后于配料创新，「清单里没有」不等于「不安全」，只等于「不在本部分许可范围内、须走其他法源」。
+- **最强反对意见必须保留**：Part 172 是约 150 种物质的逐条许可清单，**约四分之一条款（实测 39/154，25.3%）把规格整体外转**到 FCC/厂商方法（本包只能给「去哪查」而非「是什么」）。若不做严格的效力层与接口标注，把 Part 172 并入以危害分析为核心的技能包，会诱导使用者把「添加剂被许可」误当「产品安全合规」——**这是本卡与 5 张子卡 B 段共同的红线**。同时须保留另一侧反对意见：许可清单式的逐物质管理本身可能滞后于配料创新，「清单里没有」不等于「不安全」，只等于「不在本部分许可范围内、须走其他法源」。
 - **三十一类不可混引**：八套法规编号〔§ 101 / 108 / 113 / 114 / 117 / 120 / 123 / 172.xxx〕并列；FDA 指南（PCHF 指南、L.mono 草案、SECG、Ed.5、Handbook）为 should 建议层；CPGM / CP / IOM 为检查员视角、不创设企业义务。冲突时法规正文为准，指南只作解释与例证。
