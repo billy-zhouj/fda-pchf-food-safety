@@ -404,6 +404,80 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 > "the fact that the butternut squash is fresh-cut does not change its status as"
 > —— Q&A 草案第 31 问 [pdf-page 30]；**「极少生食」品种切成 fresh-cut 后仍按〔§ 1.1305(e)〕豁免**——切不改变其「rarely consumed raw」身份。如切丁奶油南瓜仍在豁免内。这条与 B1e 的联动方向一致：**先判品种是否在 §112.2(a)(1) 上，再判形态**
 
+**⑭b 场景化判定（续）：渔船、零售平台、混配竞合、极小农户、计划与代管**
+
+> "the processing facility Kiet operates would not be required to maintain any subpart S records relating to the tuna"
+> —— Q&A 草案第 3 问 [pdf-page 5]；**〔§ 1.1305(m)〕渔船部分豁免按「船东是否已售出」划界**：未售出前，船与**船东自己经营的加工厂**都豁免，连 FLBR 记录〔§ 1.1335〕都不必留
+
+> "because it receives the tuna filets after they are sold by Kiet"
+> —— Q&A 草案第 3 问 [pdf-page 6]；**下游分销中心不在 (m) 内**（收到的是售出后的货），须按〔§ 1.1345(b)〕留「从不受管辖者收货」的记录。⚠ (m) 是**部分**豁免：若船或加工厂依 §415 须注册，仍按〔§ 1.1305(m)(2)〕留 one-up/one-back 记录
+
+> "the FLBR may rely on the partial exemption for commingled RACs in"
+> —— Q&A 草案第 4 问 [pdf-page 6]；**FLBR 把不同船次、不同时间到港的鱼混配，可援用〔§ 1.1305(h)〕**——混配**不要求同一时点发生**
+
+> "The employee from the receiving outlet does not necessarily need to go through the check-out line"
+> —— Q&A 草案第 7 问 [pdf-page 10]；**同一母公司两门店之间的偶发调拨，"偶发"不许以是否走收银台为判据**——员工之间即兴协商也可算偶发〔§ 1.1305(k)〕；但若两店有**常规共享库存**（一店实为另一店的分销商），则为常规发货，(k) 不适用
+
+> "This exemption is applicable regardless of whether the purchase is made by an employee of the purchasing entity"
+> —— Q&A 草案第 8 问 [pdf-page 10]；**委托第三方代为偶发采购，不改变 (k) 的适用**；但若采购有**合同关系**，则不论谁去买，双方都要留 full shipping/receiving 记录
+
+> "The definition further states that shipping does not include the sale or shipment of a food directly to a consumer"
+> —— Q&A 草案第 9 问 [pdf-page 10]；**第三方外卖/线上点单平台不构成 shipping 事件**——只要食品是「从零售/餐饮**直接**送到消费者」，即便平台运营网站、甚至平台安排运输，仍不算 shipping
+
+> "if the food is not sent directly to the consumer from the RFE or restaurant and is instead sent to another business entity prior to being shipped to the consumer"
+> —— Q&A 草案第 9 问 [pdf-page 11]；**但若中途先送到另一个商业实体**（如第三方前置仓）再到消费者，**就构成 shipping**，须留 shipping KDE。这是外卖/社区团购模式的关键分界
+
+> "not only to stores that are located on farms, but also to other RFEs operated by the farm"
+> —— Q&A 草案第 10 问 [pdf-page 11]；**〔§ 1.1305(b)〕〔§ 1.1305(j)〕适用于所有由农场自营的零售形态**：农场内门店、农夫市集摊位、路边摊、网店、CSA 社区支持农业
+
+> "In that situation, we would not consider the food to be sold by the farm that produced the food"
+> —— Q&A 草案第 10 问 [pdf-page 11]；**关键限制：必须是「本农场自产」**。摊位代卖邻家农场的货，(b)/(j) 均不适用——但该摊位本身可能按〔§ 1.1305(i)〕小零售豁免（此时不论产地）；买方若是零售/餐饮且属偶发采购，可另用 (k)
+
+> "we look to whether or not the farm that produced the food is operating the RFE where the food is sold"
+> —— Q&A 草案第 11 问 [pdf-page 12]；**判断「是否由农场主售出」的唯一标准：生产该食品的农场是否在经营该零售点**，不看谁在柜台
+
+> "might be staffed by an employee who does not have a leadership position"
+> —— Q&A 草案第 11 问 [pdf-page 12]；**临时工/无管理职务者销售，仍算「农场主售出」**——只要摊位由该农场经营
+
+> "If different species of fish are stored or shipped together, but not treated as a single commodity, then no commingling has occurred"
+> —— Q&A 草案第 14 问 [pdf-page 15]；**混配的构成要件是「当作单一商品」**。同一车分别装鳕鱼与三文鱼、分别列项、分别加工 → **不构成混配**，不得援用〔§ 1.1305(h)〕；但若混成「小杂鱼原料」作为单一商品售出（如做鱼酱），可构成
+
+> "a firm is never required to take an exemption just because it is available to them"
+> —— Q&A 草案第 15 问 [pdf-page 16]；**豁免永远可选、不可强制**——企业可选择**保留全套记录**而不主张豁免。这条在实务上很重要：「豁免反而更难管理」时，直接做全套记录是合规且被认可的路径
+
+> "a full set of receiving records under"
+> —— Q&A 草案第 15 问 [pdf-page 16]；**同理，用全套 transformation 记录〔§ 1.1350〕替代 kill step 记录、或对已 kill step 的食品仍留发货记录，都属允许多留**。多留不违规，少留才违规
+
+> "It is likely that under the Food Traceability Rule, you are the initial packer in this scenario because the food has not yet been packed"
+> —— Q&A 草案第 18 问 [pdf-page 18]；**未初包装的农产品收到后自行包装，收货方大概率为 initial packer**；即使用临时容器转运，依 Q17 仍按 initial packer 处理，须走〔§ 1.1330(c)〕（从不受管辖者收货后初包装）
+
+> "could use his personal name (e.g., Juan Ramirez) as the"
+> —— Q&A 草案第 18 问 [pdf-page 19]；**集货商无企业名称时**，〔§ 1.1330(c)(4)〕的「business name」可用**个人姓名**；其无固定经营场所时，可用**住宅地址与手机号**充当 physical location address 与 phone
+
+> "If you had an arrangement with the farmers for them to sell or otherwise provide you with the produce"
+> —— Q&A 草案第 18 问 [pdf-page 19]；**分界在「与农户有无业务关系」**：无 → 集货商是「你收货的上家」，走〔§ 1.1330(c)〕；有 → **每个农户各自是上家**，走〔§ 1.1330(a)〕（含农场 location description）；此时运货人降为**运输商**，〔§ 1.1305(n)〕豁免、不必记其 KDE
+
+> "firms that are fully exempt from the rule are not"
+> —— Q&A 草案第 24 问 [pdf-page 23]；**完全豁免主体不需追溯计划**〔§ 1.1315(a)〕只约束「subject to this subpart」者
+
+> "Firms that are partially exempt from the rule are still"
+> —— Q&A 草案第 24 问 [pdf-page 23]；**部分豁免主体仍须追溯计划**——因为仍有义务，例如〔§ 1.1305(c)〕包装贴标豁免仍要求标签含农场名、完整地址与电话
+
+> "the traceability plan could be limited to the farm"
+> —— Q&A 草案第 24 问 [pdf-page 24]；**混合状态可拆分**：同一农场既有完全豁免（直销）又有非豁免（走供应链）食品时，**计划可只覆盖非完全豁免的那部分**
+
+> "If another entity is maintaining records on your behalf, they can also send those records to the next point in the supply chain on your behalf"
+> —— Q&A 草案第 25 问 [pdf-page 24]；**第三方代管记录者，可代你向下游传递、也可代你直接交给 FDA**；但〔§ 1.1455(b)〕的**最终责任仍在你**，且须保证 24 小时内可取到
+
+> "it may make sense for the third party to send the records directly to FDA"
+> —— Q&A 草案第 25 问 [pdf-page 24]；**记录提供方式（现场审阅／第三方直发／电子表格直发）可与 FDA 代表协商**；若 FDA 要求现场审阅，则仍须 24 小时内送到现场（〔§ 1.1455(c)(2)〕：电子记录从现场可访问即视为「在现场」）
+
+> "the transport of food by an airline caterer to an airline would constitute a shipping event"
+> —— Q&A 草案第 28 问 [pdf-page 26]；**航空配餐公司向航空公司供货 = shipping 事件**（多数配餐是为卖给航司而非消费者），即便配餐公司就在机场内或附近
+
+> "more specific location information, such as the runway to which the food is sent, is not required"
+> —— Q&A 草案第 28 问 [pdf-page 27]；**location description 只到机场所在地的物理地址**即可，**不必写跑道**；航班号也**不是必填**（虽然留住常有用）
+
 ---
 
 ## I — 自述
@@ -493,6 +567,26 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 | 做生蚝，且属 NSSP 覆盖 | B1f | **在清单但豁免**〔§ 1.1305(f)〕——与上一条路径不同；失去 NSSP 覆盖则义务回弹 |
 | 做鲶鱼（Siluriformes） | B1g | **不在清单**，理由是 USDA 管辖分流，**不得说成因风险低** |
 | 宠物食品 | B1h | 动物食品不在清单构建范围（与逐款豁免不同层） |
+
+**模式与身份类场景（对应 ⑭ / ⑭b 草案问答，均属 `Draft-Not for Implementation` 解释，不得当合规依据锁定）**
+
+| 场景 | 判定路径 | 结论 |
+|---|---|---|
+| 通过美团/微信小程序等第三方平台卖餐给消费者 | Q9 [p10] | **不构成 shipping**（直接送消费者），不需 shipping KDE；平台即使安排骑手也不改变 |
+| 同上，但食品先送到第三方前置仓再配给消费者 | Q9 [p11] | **构成 shipping**，须留 shipping KDE——这是社区团购/前置仓模式的分界 |
+| 母公司两门店之间调一箱货 | Q7 [p10] | 看是否**常规共享库存**：是 → 常规发货，须留 KDE；否（员工即兴协商）→ 可为偶发〔§ 1.1305(k)〕，**不以是否走收银台为判据** |
+| 农夫市集摊位卖自家货 | Q10 Q11 [p11–12] | 〔§ 1.1305(b)/(j)〕适用；**卖别人的货不适用**——但摊位本身可能按 (i) 小零售豁免 |
+| 摊位由临时工看摊 | Q11 [p12] | 仍算「农场主售出」——**只看生产该食品的农场是否在经营该摊位**，不看谁在柜台 |
+| 集货商从后院农户收散装菜转卖给我 | Q18 [p18–19] | 我大概率为 **initial packer**；走〔§ 1.1330(c)〕（从不受管辖者收货后初包装）；集货商无名称用**个人姓名**、无场所用**住宅地址+手机号** |
+| 同上，但我与农户有直接业务关系 | Q18 [p19] | **每个农户各自是上家**，走〔§ 1.1330(a)〕（含农场 location description）；运货人降为运输商，〔§ 1.1305(n)〕豁免 |
+| 渔船船东捕鱼后送自己加工厂，**尚未售出** | Q3 [p5] | 船与加工厂**都**在〔§ 1.1305(m)〕内，连 FLBR 记录都不必留；但依 §415 须注册者仍留 one-up/one-back〔§ 1.1305(m)(2)〕 |
+| 加工厂把鱼片卖给分销中心后才算售出 | Q3 [p6] | 分销中心**不在 (m) 内**，须按〔§ 1.1345(b)〕留「从不受管辖者收货」记录 |
+| FLBR 混配不同船次到港的鱼 | Q4 [p6] | 可援用〔§ 1.1305(h)〕——**混配不要求同一时点发生** |
+| 同车装鳕鱼与三文鱼，分别列项分别加工 | Q14 [p15] | **不构成混配**（未当作单一商品），不得用 (h) |
+| 混配 RAC 收到后做 kill step | Q15 [p16] | 可**择一或组合**豁免，但须履行各自对价；**且豁免永远可选不可强制**——直接留全套记录同样合规 |
+| 豁免主体要不要追溯计划 | Q24 [p23–24] | **完全豁免不需计划**；**部分豁免仍须计划**；混合状态**计划可只覆盖非完全豁免部分** |
+| 第三方代管我的记录 | Q25 [p24] | 可代传下游、可代交 FDA；**最终责任仍在我**，24 小时可达义务不变 |
+| 航空配餐公司向航司供货 | Q28 [p26–27] | **是 shipping + receiving**（即使同在机场内）；location description 只到机场物理地址，**不必写跑道**，航班号非必填 |
 
 ---
 
@@ -658,6 +752,13 @@ FDA 在本规则落地页提供**官方电子可排序表格模板**（Excel / P
 2. **同一公司跨门牌号内部调拨 = shipping + receiving**；**同一门牌号内挪动不触发**〔§ 1.1310〕`shipping` 定义（Q27）。注意这与「两个**不同**公司同门牌号仍算 shipping + receiving」不矛盾——前者看公司，后者看门牌号。
 3. **混配豁免只给 RAC**〔§ 1.1305(h)〕：去壳去肠线后不再是 RAC，豁免失效（Q13）；但若进料豁免、出料不豁免，则**收货记录免、发货记录不免**，transformation 只留〔§ 1.1350(a)(2)〕产出侧（Q22）。
 4. **供应商数据不准不免责**（Q26）：〔§ 1.1345〕收货义务独立，**无 safe harbor**。
+
+**再加三条原则（⑭b 草案问答，常被忽略但极实用）：**
+
+5. **豁免永远可选、不可强制**（Q15）：`a firm is never required to take an exemption just because it is available to them`。企业可**自愿保留全套记录**而不主张豁免——当「管理豁免反而更麻烦」时，直接做全套是合规路径。**多留不违规，少留才违规**：全套 transformation 记录可替代 kill step 记录，已 kill step 的食品仍可留发货记录。
+6. **计划义务按豁免类型分层**（Q24）：**完全豁免 → 不需追溯计划**（〔§ 1.1315(a)〕只约束 "subject to this subpart" 者）；**部分豁免 → 仍须计划**（如〔§ 1.1305(c)〕的包装贴标豁免仍有标签要求）；**混合状态 → 计划可只覆盖非完全豁免部分**。
+7. **「直接送消费者」不构成 shipping**（Q9）：第三方外卖平台、线上点单、平台安排配送，只要食品从零售/餐饮**直接**到消费者，均非 shipping；**但中途经第三方前置仓再到消费者，就变成 shipping**。这是社区团购/前置仓模式的分界点。
+8. **集货商边界看「有无业务关系」**（Q18）：与农户**无**业务关系 → 集货商是「你收货的上家」，走〔§ 1.1330(c)〕，且允许用**个人姓名、住宅地址、手机号**充当 location description；与农户**有**业务关系 → **每个农户各自是上家**，走〔§ 1.1330(a)〕（须记农场 location description），运货人降为运输商而〔§ 1.1305(n)〕豁免。
 
 **B14 — 与 SECG（2023-05 Small Entity Compliance Guide）的两处已知偏差。**
 SECG 是**指南层**（`Contains Nonbinding Recommendations`），与法规正文冲突时**一律以条文为准**。已核对出两处：
