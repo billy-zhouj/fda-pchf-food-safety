@@ -4,7 +4,11 @@
 
 *⚠ **v4.30 起本卡增列第二层：SECG（指南层）**——`Requirements for Additional Traceability Records for Certain Foods: What You Need to Know About the FDA Regulation: Small Entity Compliance Guide`（**2023-05**，**38 页**，Docket **FDA-2023-D-1336**，每页页眉 `Contains Nonbinding Recommendations`）。它是**指南建议层**，不创设义务；与条文冲突时**一律以条文为准**（已知冲突见 B14）。引用写「SECG 第 X 问」；**不得引其合规日期**（已过期，见 T1）。*
 
-*⚠ **效力层与版本口径**：本卡是 v4.22 为本包新增的**第二十六来源**，原「二十五类不可混引」自本轮起为**二十七类不可混引**；〔§ 1.13xx〕/〔§ 1.14xx〕是全包**第十一套独立法规编号**，与〔§ 1.5xx〕（FSVP）**同属 Part 1、但分属不同 Subpart、编号连续且互不覆盖**——`Subpart S = § 1.1300–1.1465`，`Subpart L = § 1.500–1.514`，中间隔着 Subparts M–R。两套都写「§ 1.x」，**引用时必须带 subpart 归属，不得只说『part 1』**。⚠ 本件是 **2026-11-20 现行快照**，不是 4-1-25 Edition 年度编纂版、不是新规发布日。全卡引用统一写〔§ 1.13xx〕/〔§ 1.14xx〕+ `[pdf-page N]`（SECG 引用另注「SECG 第 X 问」）。*
+*⚠ **v4.31 起增列第三层：2026-02 Q&A 草案指南（全包最低层）**——`Questions and Answers About Requirements for Additional Traceability Records for Certain Foods`（**2026-02**，**31 页**，Docket **FDA-2025-D-2837**，页眉 `Draft-Not for Implementation`，Q1–Q31）。**草案层，低于 SECG**；三层效力依次为**条文 ＞ SECG ＞ 本草案**（T9）。其价值在**场景化判定**（B16）——「我这种情形算不算」最有用的一层，但**不得据以锁定客户结论**。引用写「Q&A 草案第 N 问」。*
+
+*⚠ **FR 页码有两级，不可混**（T8）：引**整部规则/前言**用 **`87 FR 70910`**（70910–71088）；引**Subpart S 条文**的 eCFR `Source` 字段是 **`87 FR 71077`**。两者相差 167 页，**不是两份文件、不是笔误**。*
+
+*⚠ **效力层与版本口径**：本卡是 v4.22 为本包新增的**第二十六来源**，原「二十五类不可混引」自本轮起为**二十七类不可混引**；〔§ 1.13xx〕/〔§ 1.14xx〕是全包**第十一套独立法规编号**，与〔§ 1.5xx〕（FSVP）**同属 Part 1、但分属不同 Subpart、编号连续且互不覆盖**——`Subpart S = § 1.1300–1.1465`，`Subpart L = § 1.500–1.514`，中间隔着 Subparts M–R。两套都写「§ 1.x」，**引用时必须带 subpart 归属，不得只说『part 1』**。⚠ 本件是 **2026-11-20 现行快照**，不是 4-1-25 Edition 年度编纂版、不是新规发布日。全卡引用统一写〔§ 1.13xx〕/〔§ 1.14xx〕+ `[pdf-page N]`（SECG 写「第 X 问」、草案写「Q&A 草案第 N 问」，两者页码基准各自独立）。*
 
 *本卡定位：给**受 FTL 约束主体的法定追溯记录义务链**——哪些食品在清单上、谁被豁免、六类关键追踪事件各要记哪几个关键数据元、追溯批号什么时候必须新赋什么时候禁止新赋、追溯计划写什么、记录存几年、FDA 索要时多久要到、不要电子可排序表格的三种例外，以及**企业能否求变通（修改要求 / 豁免 / 免除三条通道）**。⚠ **与 CAP-29（IOM Ch.6 进口准入）和 CAP-33（FSVP）是三层不是一件**：CAP-33 管进口商对**境外供应商**的验证义务，本卡管**食品在供应链上流动时**的记录义务；两者可同时适用（进口 FTL 食品的进口商既要 FSVP，又要追溯记录）。与 CAP-08 召回的分流：召回是**出事后**的处置义务，追溯是**平时**的记录基础——召回跑不动多半是追溯记录断链，但两条义务的法源与时点不同。*
 
@@ -77,6 +81,36 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 3. **「unless otherwise stated」是留口**：第二份通知可自行指定生效日。因此不得替 FDA 推算出某个日期，须以**该份通知的原文**为准。
 
 > ⚠ 本条是**页面口径对条文的细化**，不是新增义务。〔§ 1.1465(c)〕仍是唯一法源；页面只是明确了条文里「publication」的所指。引用时写「〔§ 1.1465(c)〕；生效起算点按 FDA FTL 页面所载更新程序（第二份 FR 通知）」，两层并写，不得只引页面。
+
+### T8 — 两个 FR 页码不是同一个：规则本体 `87 FR 70910`，Subpart S 条文页 `87 FR 71077`
+
+| 引用对象 | 正确写法 | 依据 |
+|---|---|---|
+| **整部最终规则**（含前言 Response 1–4xx、经济影响分析等 179 页） | **`87 FR 70910`**（70910–71088） | 联邦纪事文件 2022-24417；SECG 与 2026-02 Q&A 草案均用此 |
+| **Subpart S 条文本体**（§§1.1300–1.1465） | **`87 FR 71077`** | eCFR 的 `Source:` 字段标注 |
+| **前言的某个具体答复** | 如 `87 FR 70910 at 70990` | 规则前言自身体例 |
+
+**为什么必须分开**：`70910` 是**文件起始页**（前言从这一页开始），`71077` 是**条文开始的起始页**，两者相差 167 页。本卡原写「SOURCE 为 `87 FR 71077`」，对 eCFR 的 Source 字段是准确的，但**若被理解为「规则发布在 87 FR 71077」就不对**。
+
+**三条使用纪律**：
+1. **引规则整体或引前言** → 一律 `87 FR 70910`；引前言具体页 → `87 FR 70910 at 7xxxx`。
+2. **引条款** → 直接写〔§ 1.13xx〕/〔§ 1.14xx〕，**不必也不宜附 FR 页**（eCFR 是更稳定的载体）。
+3. 见到 `87 FR 70910` 与 `87 FR 71077` 并存时**不要当成两份文件或笔误**——它们是同一份规则的不同页。
+
+> 附带：该规则于 **2023-02-01** 有更正（`C1-2022-24417`）；`88 FR 65815`（2023-09-26）是本 subpart 的修订。
+
+### T9 — 2026-02 Q&A 草案指南的时点与效力（Docket FDA-2025-D-2837）
+
+| 项目 | 内容 |
+|---|---|
+| 文件 | `Questions and Answers About Requirements for Additional Traceability Records for Certain Foods: Guidance for Industry`，**2026 年 2 月**，**31 页**，Docket **FDA-2025-D-2837** |
+| 效力 | **草案**：首页 `Draft Guidance` / `This guidance is being distributed for comment purposes only.`，每页页眉 `Contains Nonbinding Recommendations` + **`Draft-Not for Implementation`**——全包**最低一层**，低于 SECG 最终指南 |
+| 结构 | A–J 十类，**Q1–Q31 共 31 问**（Farms / Fishing Vessels / Raw Molluscan Shellfish / RFE & Restaurants / Commingling / Initial Packing / Transformation / Traceability Plan / Recordkeeping / FTL） |
+| 评议期 | 公布后 **90 天**（依 21 CFR 10.115(g)(5)）内提交，以确保在定稿前被考虑 |
+| 重要时点信息 | 其 Background 明确写 **`FDA has proposed extending the compliance date ... to July 20, 2028`**——**这份 2026-02 的草案已承认延期，而 2023-05 的 SECG 没有**。这是判断两份指南新旧的**最快标志** |
+| 引用纪律 | 必须写「**Q&A 草案第 N 问**」并标明其为 `Draft-Not for Implementation`；**不得据草案锁定客户结论**；与 SECG 或条文冲突时**依次以条文 ＞ SECG ＞ 本草案**为准 |
+
+---
 
 ### T7 — SECG（2023-05，Docket FDA-2023-D-1336）的地位与时点
 
@@ -299,6 +333,76 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 
 > "the effective date of the decision will be 1 year after the date of our response to the waiver recipient"
 > —— 〔§ 1.1450(a)(2)〕[pdf-page 22]；**撤销单个主体免除给 1 年过渡**，起算点是**对申请人的书面答复日**（不是公告日）——与〔§ 1.1400(b)〕的「公告日后 1 年」起算点不同
+
+**⑭ 场景化判定（2026-02 草案指南，`Draft-Not for Implementation`，Docket FDA-2025-D-2837）**：
+
+> ⚠ 本小节 14 段引自**草案指南**（31 页，A–J 分类，Q1–Q31 共 31 问），页眉 `Draft-Not for Implementation`。它是本卡**效力最低的一层**，只解释 FAC 对条文的理解，**不创设义务**；引用须标「Q&A 草案第 N 问」，与条文冲突时以条文为准。其价值在于把抽象条文落成场景，是答复「我这种情形算不算」时最有用的一层——但不能当作可援引的合规依据。
+
+> "This exemption relates to the value of all of the produce sold, regardless of whether the produce is on or off the FTL."
+> —— Q&A 草案第 1 问 [pdf-page 4]；**〔§ 1.1305(a)(1)(ii)〕的 $25,000 算的是「该农场全部农产品的价值」，不管在不在 FTL 上**——常见误答是只算 FTL 上的那部分
+
+> "However, it does not relate to the value of non-produce items."
+> —— Q&A 草案第 1 问 [pdf-page 4]；**但不算非农产品**（如奶酪）。故同一农场可有「农产品部分豁免、奶酪部分不豁免」的分裂状态——两本账分开算
+
+> "Once the manufacturer cooks and cans the clams, they are no longer raw, and the exemption in"
+> —— Q&A 草案第 5 问 [pdf-page 7]；**贝类豁免随「不再是 raw」而失去**，此时改挂〔§ 1.1305(d)(3)〕kill step 豁免，对价为 kill step 记录。罐头蛤蜊最终只需留 1 份 kill step 记录（收货记录已由〔§ 1.1305(f)〕免、变换与发货记录由 (d)(3) 免）
+
+> "When seafood is frozen (or headed and/or eviscerated, as discussed below) with the sole intent of preparing it for holding on board a harvest vessel"
+> —— Q&A 草案第 12 问 [pdf-page 13]；**船上冷冻/去头/去内脏不构成 commingled 定义里的 `processing`**——否则混配豁免对水产几乎永不成立。判据是「唯一目的是为在捕捞船上holding 作准备」
+
+> "when activities such as heading, eviscerating, or freezing are done in other contexts, such as in a seafood processing facility"
+> —— Q&A 草案第 12 问 [pdf-page 13]；**同样的动作在岸上加工厂或养殖场做，就构成 `processing`**——同一动作因场所与目的不同而定性不同，这是本卡最容易答错的一处
+
+> "if at a later time the commingled shrimp are peeled and deveined, they would no longer be a RAC"
+> —— Q&A 草案第 13 问 [pdf-page 14]；**混配豁免只给 RAC**：去壳去肠线后不再是 RAC，〔§ 1.1305(h)〕随之失效——「进来时豁免、出去时不豁免」需按第 22 问处理
+
+> "we noted that, in general, packing means putting a product into a container that is distributed in commerce"
+> —— Q&A 草案第 16 问 [pdf-page 16]；**`packing` 指装进「进入商业流通」的容器**；仅为把产品从田间运到包装厂的**临时容器不算**（见 87 FR 70910 at 70990）
+
+> "FDA will generally not substitute our own judgement for the judgement of the supply chain members in determining which entity should be considered the initial packer"
+> —— Q&A 草案第 16 问 [pdf-page 17]；**由供应链各方自行协商确定 initial packer，FDA 原则上不推翻**。默认定性：**第一个把 RAC 从农场发往他址的人**推定为 initial packer，除非他知道下游包装厂自认 initial packer 并愿意留 16 项 KDE
+
+> "does not need to be specific enough to identify the exact physical location"
+> —— Q&A 草案第 17 问 [pdf-page 17]；**TLC source 的 location description 不必精确到具体田块**——田间初包装时可用农场街道地址，无街道地址则用**一组坐标（如农场大门）**即可；田块级信息另由〔§ 1.1315(a)(5)(i)〕〔§ 1.1325(a)(1)(v)〕〔§ 1.1330(a)(5)〕承担，**两套要求不互相替代**
+
+> "is not, in and of itself, a transformation event"
+> —— Q&A 草案第 19 问 [pdf-page 19]；**拆托盘本身不是 transformation**。但若拆托盘是分选重包装的一部分（如按成熟度重装），则**是** transformation，重包装者成为 TLC source 并通常新赋 TLC；仅取出一箱以备货的，**不是** transformation
+
+> "this does not constitute transformation"
+> —— Q&A 草案第 19 问 [pdf-page 20]；配送中心为履约取出一箱、或从箱里取一瓶，**不构成** transformation，TLC 不变、不成为 TLC source
+
+> "In a situation where the culling process occurs outside of repacking an FTL food, this would not be considered a transformation event"
+> —— Q&A 草案第 20 问 [pdf-page 20]；**单独挑拣（culling）不是 transformation**；数量减少不记在 transformation，而是**记在 shipping 与 receiving 的 quantity KDE 上**（收 1 项、发 1 项，两者差额即挑掉量）
+
+> "You do not need to keep records for any FTL foods that are produced during an intermediate step"
+> —— Q&A 草案第 21 问 [pdf-page 20]；**连续加工只看「进料有无 FTL 食品」和「出料有无 FTL 食品」**，中间步骤产生的 FTL 食品若随即被继续加工成最终食品，不需要为它留记录
+
+> "putting a sticker on a case of food to help with internal tracking does not constitute"
+> —— Q&A 草案第 23 问 [pdf-page 23]；**内部跟踪贴纸、托盘牌照不构成 `relabeling`**，故不是 transformation。但**换品牌名属于 relabeling**，即使未重包装也构成 transformation
+
+> "there is no “safe harbor” for a firm that receives incomplete or inaccurate records from their supplier"
+> —— Q&A 草案第 26 问 [pdf-page 25]；**供应商给的数据不准或不全，不能免责**——〔§ 1.1345〕的收货记录义务是**独立的**，上家违约不构成下家抗辩。FDA 通常先给自愿纠正机会，但不因此免除义务
+
+> "Receivers are responsible for maintaining the records required under"
+> —— Q&A 草案第 26 问 [pdf-page 25]；收货方须保证自己手上的收货 KDE **准确**，不能以「抄自上家」为由免责
+
+> "even in the rare situation where both locations are at the same street address"
+> —— Q&A 草案第 27 问 [pdf-page 25]；**两家不同公司即使同门牌号，转移也是 shipping + receiving 事件**（intercompany shipment）；location description 靠**营业名称与电话**区分。反过来说，**同一公司跨门牌号内部调拨**才触发 shipping/receiving，同一门牌号内挪动不触发
+
+> "it must be a working phone number that connects to an individual who has familiarity with the farm"
+> —— Q&A 草案第 29 问 [pdf-page 27]；**location description 的电话不必接通该物理场所**（季节性农场可留手机号），但必须是**能联系到懂追溯程序的人**的工作电话。物理地址（或坐标）仍须对应该场所
+
+> "you do not need to keep records about transporters"
+> —— Q&A 草案第 30 问 [pdf-page 28]；**〔§ 1.1305(h)(3)〕〔§ 1.1305(m)(2)〕〔§ 1.1360(b)〕三处的「上下家记录」只记非运输商**（nontransporter immediate previous source / subsequent recipient），不含 transporter 那一层——与〔§ 1.1305(n)〕运输商豁免同向
+
+> "been physically altered to no longer be in its whole state"
+> —— Q&A 草案第 31 问 [pdf-page 30]；**`fresh-cut` 的判定标准**：新鲜果蔬经物理改变**不再处于完整状态**（切、丁、削皮、刨丝、撕等），且**未经额外加工**（漂白/冷冻/烹煮/罐装/泡在果汁糖浆酱汁中），可有清洗或其他处理
+
+> "a quartered head of fresh cabbage is no longer in its whole state, and is therefore a fresh-cut vegetable"
+> —— Q&A 草案第 31 问 [pdf-page 30]；**三个高频实例**：去尾欧防风（tailed parsnips）**仍是完整状态**→不是 fresh-cut；**去外叶的整头生菜仍是完整状态**→不是 fresh-cut；**四切甘蓝**→不再是完整状态→**是 fresh-cut**
+
+> "the fact that the butternut squash is fresh-cut does not change its status as"
+> —— Q&A 草案第 31 问 [pdf-page 30]；**「极少生食」品种切成 fresh-cut 后仍按〔§ 1.1305(e)〕豁免**——切不改变其「rarely consumed raw」身份。如切丁奶油南瓜仍在豁免内。这条与 B1e 的联动方向一致：**先判品种是否在 §112.2(a)(1) 上，再判形态**
 
 ---
 
@@ -538,6 +642,22 @@ FDA 在本规则落地页提供**官方电子可排序表格模板**（Excel / P
 共 **34 项**（按 SECG 列表计数）。本卡此前在 B1e 只举了 dill / collards / figs 三例，**完整清单以此为准**。用法：清单上有五处条目挂「§ 112.2(a)(1) 所列者按〔§ 1.1305(e)〕豁免」，判断某具体品种是否落在豁免内，须查这份 §112.2(a)(1) 全表，**不能只看名字像不像农产品**。
 
 **② FDA 官方豁免判定软件工具**：SECG 第 D 问载明 FDA 开发了辅助判定豁免是否适用的工具（`https://collaboration.fda.gov/tefcv13/`）。**该工具是辅助，不是判据**——工具结论与条文冲突时以条文为准，且工具不承担企业对判定的责任。
+
+**B16 — 草案指南里三处「同一动作、不同定性」，是本卡最易答错的区域。**
+
+〔§ 1.1310〕的定义看似简单，但同一动作因**场所、目的、对象状态**不同而定性不同。2026-02 Q&A 草案把这三组区分讲清了（引用须标「草案第 N 问」，见 T9）：
+
+| 动作 | 定性 A | 定性 B | 关键判据 |
+|---|---|---|---|
+| **冷冻 / 去头 / 去内脏**（Q12） | 船上为 holding 作准备 → **不构成** `processing`，混配豁免仍可用 | 岸上加工厂或养殖场做 → **构成** `processing`，混配豁免失效 | **唯一目的**是否为「准备在捕捞船上 holding」 |
+| **拆托盘**（Q19） | 仅取一箱履约 → **不是** transformation，TLC 不变 | 分选后按成熟度重包装 → **是** transformation，重包者成 TLC source 并新赋 TLC | 有**无重包装或其他改变**行为 |
+| **贴标 / 挑拣**（Q20 Q23） | 内部跟踪贴纸、托盘牌照 → **不是** `relabeling`；单独挑拣 → **不是** transformation | 换品牌名 → **是** `relabeling`（即使未重包装）；挑拣属重包装环节 → **是** transformation | 是否**改变食品或其标签的法律意义**，或是否**属重包装的一部分** |
+
+**由此产生四条推论，须与既有条款对应：**
+1. **挑拣后数量减少不记 transformation**，而是记在**收货 quantity KDE**〔§ 1.1345(a)(2)〕与**发货 quantity KDE**〔§ 1.1340(a)(2)〕上，两者差额即挑掉量（Q20）。
+2. **同一公司跨门牌号内部调拨 = shipping + receiving**；**同一门牌号内挪动不触发**〔§ 1.1310〕`shipping` 定义（Q27）。注意这与「两个**不同**公司同门牌号仍算 shipping + receiving」不矛盾——前者看公司，后者看门牌号。
+3. **混配豁免只给 RAC**〔§ 1.1305(h)〕：去壳去肠线后不再是 RAC，豁免失效（Q13）；但若进料豁免、出料不豁免，则**收货记录免、发货记录不免**，transformation 只留〔§ 1.1350(a)(2)〕产出侧（Q22）。
+4. **供应商数据不准不免责**（Q26）：〔§ 1.1345〕收货义务独立，**无 safe harbor**。
 
 **B14 — 与 SECG（2023-05 Small Entity Compliance Guide）的两处已知偏差。**
 SECG 是**指南层**（`Contains Nonbinding Recommendations`），与法规正文冲突时**一律以条文为准**。已核对出两处：

@@ -32,7 +32,8 @@ MANIFEST = [
     (C + '/intentional-adulteration-draft-2019.md',P + '/draft-ia-2018-part1.md',         'paged'),
     (C + '/intentional-adulteration-draft-2020.md',P + '/draft-ia-2016.md',               'paged'),
     (C + '/food-traceability-records.md',          [P + '/cfr-part1-subpartS-2026.md',
-                                                     P + '/secg-part1-subpartS-2023.md'], 'paged'),
+                                                     P + '/secg-part1-subpartS-2023.md',
+                                                     P + '/draft-qa-traceability-2026.md'], 'paged'),
     (C + '/sanitary-transportation.md',            P + '/cfr-part1-subpartO-2026.md',     'paged'),
     (C + '/fsvp-statutory-requirements.md',        P + '/cfr-part1-subpartL-2026.md',     'paged'),
     (C + '/fsvp-guidance-2023.md',                 P + '/fsvp-guidance-2023.md',          'paged'),
@@ -86,16 +87,12 @@ def hard(s):
 def run_one(card, ex, mode):
     exs = ex if isinstance(ex, (list, tuple)) else [ex]
     if mode == 'paged':
-        # 多来源：首个来源为「页码基准件」，仍校验页码；其余来源只作命中兜底
-        # （如 SECG 指南层引文，页码基准与条文件不同，不参与页码比对）。
-        pages = load(os.path.join(ROOT, exs[0]))
-        joined = ' '.join(b for _, b in pages)
-        extra_joined = ''
-        for extra in exs[1:]:
-            ep = load(os.path.join(ROOT, extra))
-            extra_joined += ' ' + ' '.join(b for _, b in ep)
-        if extra_joined:
-            joined += extra_joined
+        # 多来源：每个来源各自一组 pages。命中任一来源即算通过；
+        # 仅当命中「首个来源（页码基准件）」时才校验页码——其余来源
+        # （SECG、草案指南等）页码基准不同，只作命中判断，不比对页码。
+        srcs = [load(os.path.join(ROOT, e)) for e in exs]
+        pages = srcs[0]
+        joined = ' '.join(' '.join(b for _, b in s) for s in srcs)
         checkpage = True
     else:
         # pageless：文件无 `<!-- pdf-page N -->`，load() 会返回空；读全文归一，多源取并集。
@@ -104,24 +101,36 @@ def run_one(card, ex, mode):
                  .read().replace('\r\n', '\n'))
             for e in exs)
         pages = []
+        srcs = []
     hardhay = re.sub(r'[^a-z0-9]', '', joined)
     ok = off = miss = known = total = 0
     for q, cite in card_quotes(card):
         total += 1
         segs = segments(q)
-        if mode == 'paged' and checkpage:
-            hits = [locate(pages, s) for s in segs]
-            got = all(h is not None for h in hits)
+        if mode == 'paged':
+            # 逐来源尝试：先找基准件，再找其余来源。
+            hit_src = None
+            hits = None
+            for si, s in enumerate(srcs):
+                hs = [locate(s, seg) for seg in segs]
+                if all(h is not None for h in hs):
+                    hit_src, hits = si, hs
+                    break
+            got = hit_src is not None
             actual = hits[0] if got else None
-        elif mode == 'paged':  # 多来源：只逐字命中，不校验页码
-            got = all(norm(s) in joined for s in segs)
-            actual = None
+            # 页码与该引文实际命中的来源比对（各来源页码基准各自独立）。
+            verify_page = got
         else:  # pageless：整篇子串
             got = all(norm(s) in joined for s in segs)
             actual = None
+            verify_page = False
         if not got:
-            if mode == 'paged' and checkpage:
-                bad = next((s for s in segs if locate(pages, s) is None), segs[0])
+            if mode == 'paged':
+                bad = segs[0]
+                for seg in segs:
+                    if all(locate(s, seg) is None for s in srcs):
+                        bad = seg
+                        break
             else:
                 bad = next((s for s in segs if norm(s) not in joined), segs[0])
             hb = hard(bad)
@@ -133,7 +142,7 @@ def run_one(card, ex, mode):
             miss += 1
             print('    XX MISS «%s»' % bad[:60])
             continue
-        if mode == 'paged' and checkpage:
+        if verify_page:
             rm = re.search(r'pdf-page (\d+)\s*[–—-]\s*(\d+)', cite)
             pm = re.search(r'pdf-page (\d+)', cite)
             declared = int(pm.group(1)) if pm else None
