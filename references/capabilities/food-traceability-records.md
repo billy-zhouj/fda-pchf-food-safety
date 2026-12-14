@@ -2,9 +2,11 @@
 
 *来源分层：本卡取用**单套法规正文**——**21 CFR Part 1, Subpart S《Additional Traceability Records for Certain Foods》**（§§ 1.1300–1.1465，共 **33 条**），eCFR 导出 PDF（`up to date as of 11/20/2026`，**26 页**），页脚自述 `This content is from the eCFR and is authoritative but unofficial`，即**权威但非 GPO 正式文本**。Subpart S 的 SOURCE 为 `87 FR 71077, Nov. 21, 2022, as amended at 88 FR 65815, Sept. 26, 2023`。上位授权为 **FD&C Act §204(d)(2)**（FSMA §204，亦即 FD&C Act §415 增订后的 §204 追溯条款）。*
 
-*⚠ **效力层与版本口径**：本卡是 v4.22 为本包新增的**第二十六来源**，原「二十五类不可混引」自本轮起为**二十七类不可混引**；〔§ 1.13xx〕/〔§ 1.14xx〕是全包**第十一套独立法规编号**，与〔§ 1.5xx〕（FSVP）**同属 Part 1、但分属不同 Subpart、编号连续且互不覆盖**——`Subpart S = § 1.1300–1.1465`，`Subpart L = § 1.500–1.514`，中间隔着 Subparts M–R。两套都写「§ 1.x」，**引用时必须带 subpart 归属，不得只说『part 1』**。⚠ 本件是 **2026-11-20 现行快照**，不是 4-1-25 Edition 年度编纂版、不是新规发布日。全卡引用统一写〔§ 1.13xx〕/〔§ 1.14xx〕+ `[pdf-page N]`。*
+*⚠ **v4.30 起本卡增列第二层：SECG（指南层）**——`Requirements for Additional Traceability Records for Certain Foods: What You Need to Know About the FDA Regulation: Small Entity Compliance Guide`（**2023-05**，**38 页**，Docket **FDA-2023-D-1336**，每页页眉 `Contains Nonbinding Recommendations`）。它是**指南建议层**，不创设义务；与条文冲突时**一律以条文为准**（已知冲突见 B14）。引用写「SECG 第 X 问」；**不得引其合规日期**（已过期，见 T1）。*
 
-*本卡定位：给**受 FTL 约束主体的法定追溯记录义务链**——哪些食品在清单上、谁被豁免、六类关键追踪事件各要记哪几个关键数据元、追溯批号什么时候必须新赋什么时候禁止新赋、追溯计划写什么、记录存几年、FDA 索要时多久要到、不要电子可排序表格的三种例外。⚠ **与 CAP-29（IOM Ch.6 进口准入）和 CAP-33（FSVP）是三层不是一件**：CAP-33 管进口商对**境外供应商**的验证义务，本卡管**食品在供应链上流动时**的记录义务；两者可同时适用（进口 FTL 食品的进口商既要 FSVP，又要追溯记录）。与 CAP-08 召回的分流：召回是**出事后**的处置义务，追溯是**平时**的记录基础——召回跑不动多半是追溯记录断链，但两条义务的法源与时点不同。*
+*⚠ **效力层与版本口径**：本卡是 v4.22 为本包新增的**第二十六来源**，原「二十五类不可混引」自本轮起为**二十七类不可混引**；〔§ 1.13xx〕/〔§ 1.14xx〕是全包**第十一套独立法规编号**，与〔§ 1.5xx〕（FSVP）**同属 Part 1、但分属不同 Subpart、编号连续且互不覆盖**——`Subpart S = § 1.1300–1.1465`，`Subpart L = § 1.500–1.514`，中间隔着 Subparts M–R。两套都写「§ 1.x」，**引用时必须带 subpart 归属，不得只说『part 1』**。⚠ 本件是 **2026-11-20 现行快照**，不是 4-1-25 Edition 年度编纂版、不是新规发布日。全卡引用统一写〔§ 1.13xx〕/〔§ 1.14xx〕+ `[pdf-page N]`（SECG 引用另注「SECG 第 X 问」）。*
+
+*本卡定位：给**受 FTL 约束主体的法定追溯记录义务链**——哪些食品在清单上、谁被豁免、六类关键追踪事件各要记哪几个关键数据元、追溯批号什么时候必须新赋什么时候禁止新赋、追溯计划写什么、记录存几年、FDA 索要时多久要到、不要电子可排序表格的三种例外，以及**企业能否求变通（修改要求 / 豁免 / 免除三条通道）**。⚠ **与 CAP-29（IOM Ch.6 进口准入）和 CAP-33（FSVP）是三层不是一件**：CAP-33 管进口商对**境外供应商**的验证义务，本卡管**食品在供应链上流动时**的记录义务；两者可同时适用（进口 FTL 食品的进口商既要 FSVP，又要追溯记录）。与 CAP-08 召回的分流：召回是**出事后**的处置义务，追溯是**平时**的记录基础——召回跑不动多半是追溯记录断链，但两条义务的法源与时点不同。*
 
 ---
 
@@ -60,7 +62,6 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 - 本节不进入引文回归（`verification/checkcard.py` 只校验 `> "…"` 形式的法规正文引文块）；若日后 FDA 网页原文需固化，应另立页面快照提取件，不得混入 `cfr-part1-subpartS-2026.md`。
 
 ### T6 — FTL 更新程序的时间锚点（两份 FR 通知，2 年自**第二份**起算）
-
 〔§ 1.1465(c)〕只写「any additions ... become effective 2 years after the date of publication」，**未点明是哪一份 publication**。FDA 的 FTL 页面把它说清了，且比条文更具体，实务上必须按页面口径执行：
 
 | 步骤 | 内容 | 来源 |
@@ -76,6 +77,21 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 3. **「unless otherwise stated」是留口**：第二份通知可自行指定生效日。因此不得替 FDA 推算出某个日期，须以**该份通知的原文**为准。
 
 > ⚠ 本条是**页面口径对条文的细化**，不是新增义务。〔§ 1.1465(c)〕仍是唯一法源；页面只是明确了条文里「publication」的所指。引用时写「〔§ 1.1465(c)〕；生效起算点按 FDA FTL 页面所载更新程序（第二份 FR 通知）」，两层并写，不得只引页面。
+
+### T7 — SECG（2023-05，Docket FDA-2023-D-1336）的地位与时点
+
+| 项目 | 内容 |
+|---|---|
+| 文件 | `Requirements for Additional Traceability Records for Certain Foods: What You Need to Know About the FDA Regulation: Small Entity Compliance Guide`，**2023 年 5 月**，**38 页**，Docket **FDA-2023-D-1336** |
+| 效力 | **指南层**：每页页眉 `Contains Nonbinding Recommendations`。是 `should` 层建议，**不创设义务、不能替代条文** |
+| 结构 | 逐条问答体：**A–YY 共 51 问**，按 §1.1300→§1.1465 条款顺序编排，附 Table 2（豁免全表）、Table 3 类内容、术语表（IV）、资源（V） |
+| 已过时部分 | **第 C 问（合规日期）写 2026-01-20，已被 T1 覆盖** |
+| 已知错误 | **Table 2 中 §1.1305(a)(1)(i) 的基年写成 2011，条文为 2020**（见 B14） |
+| 可用于 | 操作层细节：§1.1305(e) 的 §112.2(a)(1) 完整品种清单、豁免判定软件工具、KDE 的具体字段说明、记录可得性的五种问答（LL–WW） |
+
+> SECG **未随 2025 年延期更新**。凡引用 SECG，一是必标「第 X 问」，二是**不得引它的合规日期**，三是与条文冲突时以条文为准。SECG 与 CAP-36/37/38（Part 121 的 SECG 与两份草案）同属指南层，但**对象不同、页码基准不同，不可互引**。
+
+---
 
 ---
 
@@ -239,7 +255,50 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 **⑪ FTL 本身怎么改（§1.1465）**：
 
 > "any deletions from the list will become effective immediately. Any additions to the list will become effective 2 years after the date of publication"
-> —— 〔§ 1.1465(c)〕[pdf-page 25]；**删即生效、增给 2 年**——这条决定了「我们刚被加进清单」时的合规日历起算点
+> —— 〔§ 1.1465(c)〕[pdf-page 25]；**删即生效、增给 2 年**——这条决定了「我们刚被加进清单」时的合规日历起算点（起算点是哪一份 publication，见 T6）
+
+**⑫ 修改要求（modified requirements）与豁免（exemption）——§§ 1.1360–1.1400**：
+
+> "FDA will modify the requirements of this subpart applicable to a food or type of entity, or exempt a food or type of entity from the requirements of this subpart, when we determine that application of the requirements that would otherwise apply to the food or type of entity is not necessary to protect the public health."
+> —— 〔§ 1.1360(a)〕[pdf-page 17]；判定标准只有一个：**适用原要求是否「为保护公共卫生所不必需」**。这是**面向食品类别或主体类别**的通道，不是给单个企业的救济
+
+> "is required to register with FDA under section 415 of the Federal Food, Drug, and Cosmetic Act (and in accordance with the requirements of subpart H of this part)"
+> —— 〔§ 1.1360(b)〕[pdf-page 17]；**（b）是（a）的对价**：享受修改要求或豁免、但依 §415 须注册的主体，仍须按〔§ 1.337〕〔§ 1.345〕留上家/下家记录并**存 2 年**——「豁免」不等于「无任何记录义务」
+
+> "on our own initiative or in response to a citizen petition submitted under"
+> —— 〔§ 1.1365〕[pdf-page 17]；两条启动路径：**FDA 主动** 或 **任何人依〔§ 10.30〕提公民请愿**。企业不能「申请豁免」，只能走公民请愿
+
+> "Present information demonstrating why application of the requirements requested to be modified or from which exemption is requested is not necessary to protect the public health"
+> —— 〔§ 1.1370(c)〕[pdf-page 17]；请愿须含三样：(a) 适用的食品或主体类别、(b) 拟修改的具体内容、(c) **证明「不必需」的信息**。请愿内容与评议**默认公开**〔§ 1.1375〕——商业机密不能靠请愿通道保护
+
+> "Any modified requirements that FDA adopts or exemption that we grant will become effective on the date that notice"
+> —— 〔§ 1.1390〕[pdf-page 18]；**公告发布日即生效**，除非公告另定——与「新增 FTL 食品给 2 年」的宽限逻辑相反，**修改要求与豁免不留过渡期**
+
+> "the effective date of the decision will be 1 year after the date of publication of the notice, unless otherwise stated in the notice."
+> —— 〔§ 1.1400(b)〕[pdf-page 19]；**撤销/修改已授的修改要求或豁免，给 1 年过渡**——这是本 subpart 另一个独立的「1 年」口径，与记录保存 2 年、FTL 新增 2 年、协议 3 年续签都不同
+
+**⑬ 免除（waiver）——§§ 1.1405–1.1450**：
+
+> "Application of the requirements would result in an economic hardship for an individual entity or a type of entity, due to the unique circumstances of the individual entity or type of entity"
+> —— 〔§ 1.1405(a)〕[pdf-page 19]；**免除的门槛是「经济困难 + 独特情形」**，与修改/豁免的「公共卫生不必需」是**两套完全不同的判据**，不可混用
+
+> "The waiver will not significantly impair our ability to rapidly and effectively identify recipients of a food to prevent or mitigate a foodborne illness outbreak"
+> —— 〔§ 1.1405(b)〕[pdf-page 19]；三条件**并列必须同时满足**：(a) 经济困难、(b) 不实质损害 FDA 快速识别收货方的能力、(c) 不违反公共利益
+
+> "The waiver will not otherwise be contrary to the public interest"
+> —— 〔§ 1.1405(c)〕[pdf-page 19]；(c) 是兜底条，措辞宽，是 FDA 拒绝的主要裁量入口
+
+> "will respond in writing to the person that submitted the waiver request stating whether we are granting the waiver"
+> —— 〔§ 1.1420〕[pdf-page 20]；**单个主体的免除走「书面请求」**（不是请愿），FDA 书面答复即生效；**一类主体的免除才走〔§ 10.30〕公民请愿**〔§ 1.1425〕——两条通道不要搞反
+
+> "Compliance with the waived requirements would no longer impose a unique economic hardship"
+> —— 〔§ 1.1445(a)〕[pdf-page 21]；**免除可被修改或撤销**的三个理由：经济困难消失、免除会实质损害识别能力、或违反公共利益
+
+> "The notice will provide the waiver recipient 60 days in which to submit information stating why the waiver should not be modified or revoked"
+> —— 〔§ 1.1450(a)(1)〕[pdf-page 22]；**60 天**申诉窗口——本 subpart 唯一以「天」计的短期限，且**仅对单个主体的免除**给（一类主体的免除走 FR 公告评议，见 (a)(2)）
+
+> "the effective date of the decision will be 1 year after the date of our response to the waiver recipient"
+> —— 〔§ 1.1450(a)(2)〕[pdf-page 22]；**撤销单个主体免除给 1 年过渡**，起算点是**对申请人的书面答复日**（不是公告日）——与〔§ 1.1400(b)〕的「公告日后 1 年」起算点不同
 
 ---
 
@@ -255,21 +314,36 @@ FDA 已公布**草案**执法裁量政策，拟对**未被「小零售/餐饮全
 | 记数据 | 〔§ 1.1325–1.1350〕 | 六类 CTE 各自 7–16 项 KDE，且须 `linking to the traceability lot` |
 | 传下游 | 〔§ 1.1325/1.1340〕 | 采收、冷却、发货三处须主动传递（各排除 reference document 项） |
 | 留证据 | 〔§ 1.1455〕 | 2 年、24 小时可达、出事后电子可排序表格、计划写明格式与位置 |
+| 求变通 | 〔§ 1.1360–1.1450〕 | 三条不同通道：**修改要求/豁免**（公共卫生不必需）／**免除**（经济困难+独特情形）／**部分豁免的记录兜底**（§1.1360(b) 仍留 2 年上下家记录） |
 
-**四组「易混数字」必须先分清**：
+**「易混数字」必须先分清**：
 
 | 数字 | 对象 | 出处 |
 |---|---|---|
-| **$25,000** | 小农场 / 其他初级农产品生产者（3 年均值，2020 通胀基年） | 〔§ 1.1305(a)(1)(ii)〕〔§ 1.1305(a)(3)〕 |
-| **$250,000** | 小零售/餐饮的**豁免**门槛 | 〔§ 1.1305(i)〕 |
+| **$25,000** | 小农场 / 其他初级农产品生产者（3 年均值，**2020** 通胀基年） | 〔§ 1.1305(a)(1)(ii)〕〔§ 1.1305(a)(3)〕 |
+| **$250,000** | 小零售/餐饮的**豁免**门槛（2020 基年） | 〔§ 1.1305(i)〕 |
 | **$250,000** | 小农场**免用电子表格**的门槛（与上面同数不同用） | 〔§ 1.1455(c)(3)(iii)(A)〕 |
 | **$1,000,000** | 小零售/餐饮与他人**免用电子表格**的门槛 | 〔§ 1.1455(c)(3)(iii)(B)(C)〕 |
 | **3,000 只** | 蛋鸡单场豁免线 | 〔§ 1.1305(a)(2)〕 |
-| **3 年** | 下游 kill step 书面协议的续签周期 | 〔§ 1.1305(d)(6)(iv)〕 |
+| **3 年** | 下游 kill step / commingled 书面协议的续签周期 | 〔§ 1.1305(d)(6)(iv)〕〔§ 1.1305(h)(2)(iv)〕 |
 | **2 年** | 记录保存期；旧版追溯计划保存期 | 〔§ 1.1455(d)〕〔§ 1.1315(b)〕 |
-| **2 年** | FTL 新增食品的生效宽限期 | 〔§ 1.1465(c)〕 |
+| **2 年** | FTL 新增食品的生效宽限期（自**第二份** FR 通知起） | 〔§ 1.1465(c)〕+ T6 |
+| **2 年** | 修改要求/豁免/部分豁免主体的上下家记录（按〔§ 1.337〕〔§ 1.345〕） | 〔§ 1.1360(b)〕〔§ 1.1305(h)(3)(m)(2)〕 |
+| **180 天** | 零售/餐饮直接向农场采购、F2S 的农场名址记录 | 〔§ 1.1305(j)(2)(l)(2)〕 |
+| **1 年** | 撤销/修改「已授的修改要求或豁免」的过渡期（自**公告日**起算） | 〔§ 1.1400(b)〕 |
+| **1 年** | 撤销「单个主体的免除」的过渡期（自**书面答复申请人日**起算） | 〔§ 1.1450(a)(2)〕 |
+| **60 天** | 单个主体免除被拟撤销时的申诉窗口（**仅**单个主体，一类主体走 FR 评议） | 〔§ 1.1450(a)(1)〕 |
+| **24 小时** | 记录应要求送交 FDA | 〔§ 1.1455(c)(1)〕 |
 
-⚠ **本 subpart 有四个「2 年」与三个不同门槛金额**，逐条对号，不得压成一个。
+⚠ **本 subpart 有五个「2 年」、两个起算点不同的「1 年」、一个「60 天」、一个「180 天」，以及三个不同门槛金额**，逐条对号，不得压成一个。**两个「1 年」的起算点最容易混**：〔§ 1.1400(b)〕自 FR **公告日**，〔§ 1.1450(a)(2)〕自对申请人的**书面答复日**。
+
+**三条「求变通」通道不可混用**（这是本卡原先缺失的一块，见 R 节 ⑫⑬）：
+
+| 通道 | 判据 | 申请形式 | 生效 |
+|---|---|---|---|
+| **修改要求 / 豁免**（modified requirements / exemption）〔§ 1.1360–1.1400〕 | 适用原要求**为保护公共卫生所不必需** | 面向**食品类别或主体类别**；**公民请愿**〔§ 10.30〕或 FDA 主动 | **公告日即生效**；撤销给 1 年过渡 |
+| **免除**（waiver）〔§ 1.1405–1.1450〕 | **经济困难 + 独特情形** × 不损害快速识别能力 × 不违反公共利益（三条并列） | **单个主体：书面请求**；**一类主体：公民请愿** | 单个主体：书面答复日生效；一类主体：公告日生效；撤销给 1 年过渡 + 60 天申诉（仅单个主体） |
+| **既有部分豁免的记录兜底**〔§ 1.1305(h)(3)(m)(2)〕〔§ 1.1360(b)〕 | 已获豁免但依 §415 须注册 | 不需申请，**是义务** | 即刻适用——**豁免 ≠ 无任何记录义务** |
 
 **与四张卡的接口**：
 
@@ -454,5 +528,23 @@ FDA 在本规则落地页提供**官方电子可排序表格模板**（Excel / P
 **B11 — 版本与引证口径。** `up to date as of 11/20/2026` 是 eCFR 快照日期，**不是修订生效日**；Subpart S 的 SOURCE 是 `87 FR 71077, Nov. 21, 2022, as amended at 88 FR 65815, Sept. 26, 2023`。§1.1305 的 $25,000 / $250,000 与 §1.1455 的 $250,000 / $1M 都是**通胀调整**项，引用具体金额须回 eCFR 当前版核对当年调整值；本卡给的是条文基数。
 
 **B13 — 合规日期不在本卡 R 节，属时效层（见 T 节）。** 本卡 R/A/E/B 全部是**法规正文层**（Subpart S 条文）；**合规日期、延期、执法裁量均不在条文内**，只存在于《联邦纪事》公告、国会立法与 FDA 网页。因此：① 不得把 2028-07-20 写成「〔§ 1.xxxx〕规定」；② 不得用 R 节任何条款反推合规日；③ 也不得因延期而认为该规则「已被废止」——义务条款已生效，只是执行被立法暂缓。同理不得据**草案**执法裁量政策告知客户「可免除」。
+
+**B15 — SECG 提供的两项实操细节（条文未展开）。**
+
+**①〔§ 1.1305(e)〕所引 §112.2(a)(1) 的「极少生食」完整品种清单**（SECG Table 2 给出全表，条文只给交叉引用）：
+
+> Asparagus; beans, black; beans, great Northern; beans, kidney; beans, lima; beans, navy; beans, pinto; beets, garden (roots and tops); beets, sugar; cashews; cherries, sour; chickpeas; cocoa beans; coffee beans; collards; corn, sweet; cranberries; dates; dill (seeds and weed); eggplants; figs; ginger; hazelnuts; horseradish; lentils; okra; peanuts; pecans; peppermint; potatoes; pumpkins; squash, winter; sweet potatoes; and water chestnuts.
+
+共 **34 项**（按 SECG 列表计数）。本卡此前在 B1e 只举了 dill / collards / figs 三例，**完整清单以此为准**。用法：清单上有五处条目挂「§ 112.2(a)(1) 所列者按〔§ 1.1305(e)〕豁免」，判断某具体品种是否落在豁免内，须查这份 §112.2(a)(1) 全表，**不能只看名字像不像农产品**。
+
+**② FDA 官方豁免判定软件工具**：SECG 第 D 问载明 FDA 开发了辅助判定豁免是否适用的工具（`https://collaboration.fda.gov/tefcv13/`）。**该工具是辅助，不是判据**——工具结论与条文冲突时以条文为准，且工具不承担企业对判定的责任。
+
+**B14 — 与 SECG（2023-05 Small Entity Compliance Guide）的两处已知偏差。**
+SECG 是**指南层**（`Contains Nonbinding Recommendations`），与法规正文冲突时**一律以条文为准**。已核对出两处：
+
+1. **基年写错（SECG 表 2）**：SECG Table 2 把〔§ 1.1305(a)(1)(i)〕的 $25,000 写成「adjusted for inflation using **2011** as the baseline year」，而**提取件原文与该行 (a)(1)(i) 全部同段 (ii)、(a)(3)、(i)、(c)(3)(iii) 都是 2020**。核对提取件 `cfr-part1-subpartS-2026.md` 第 41 行，(a)(1)(i) 与 (a)(1)(ii) 在**同一段**内写作 `adjusted for inflation using 2020 as the baseline year`。→ **本 subpart 全部通胀基年均为 2020；2011 是 FSVP〔§ 1.512〕的基年，不得串到本 subpart。** 遇有依据 SECG 写「2011」的情形，须回 eCFR 条文核对，不得沿袭。
+2. **合规日期已过时（SECG 第 C 问）**：SECG（2023-05）写 `The compliance date ... is Tuesday, January 20, 2026`，**已被 2025-08-07 FR 提议与 H.R. 5371 立法覆盖**，现行执行起点为 **2028-07-20**（见 T1）。SECG 之后未出新版，**凡引 SECG 的合规日即为过期信息**。
+
+> SECG 的**其余内容与条文一致**，且提供了条文未展开的实操细节（见 T7、B15），可作为操作层引用；但引用时须标「SECG 第 X 问」并注明其为 `should` 层非约束建议。
 
 **B12 — 引用规范（全包统一，三十一类不可混引）。** 〔§ 1.13xx〕/〔§ 1.14xx〕是**第十一套**独立编号，与〔§ 1.5xx〕同属 Part 1 但**分属不同 Subpart**——引用必须带 subpart 归属，不得只说「part 1」。IOM 用章号，CP 用「CP 7303.xxx PART x」，FDA 指南为 should 层。**尤其不得把〔§ 1.1325〕的 CTE 记录与〔§ 117.xxx〕的监控记录互引**——两者对象（供应链流转 vs 本厂预防控制）与主体都不同。
